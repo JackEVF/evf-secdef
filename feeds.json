@@ -1,6 +1,41 @@
 {
-  "generated": "2026-11-28T15:15:42.820Z",
+  "generated": "2026-11-29T15:17:15.074Z",
   "newsItems": [
+    {
+      "title": "From space to the territory: 2nd Earth Observation Use Case Ideas Competition for the Private Sector",
+      "link": "https://eomag.eu/elementor-8423/?utm_source=rss&utm_medium=rss&utm_campaign=elementor-8423",
+      "pubDate": "Fri, 27 Nov 2026 16:52:33 +0000",
+      "description": "Earth observation is a field with multiple applications, as demonstrated by the winning projects of the second edition of the ‘Earth Observation Use Case Ideas Competition for the Private Sector’. The initiative is promoted by the Government of Catalonia within the framework of the Catalonia Space 2",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "CORAC: Poisoned Pixels – Why Earth Observation Needs Proof, Not Trust",
+      "link": "https://eomag.eu/corac-poisoned-pixels-why-earth-observation-needs-proof-not-trust/?utm_source=rss&utm_medium=rss&utm_campaign=corac-poisoned-pixels-why-earth-observation-needs-proof-not-trust",
+      "pubDate": "Fri, 27 Nov 2026 16:40:15 +0000",
+      "description": "A few pixel values, changed so slightly that no analyst would notice, can make a flood map show dry land or an AI model miss a military convoy. Prague-based CORAC Engineering developed DeepTrace under the ESA-co-funded SITH project[1] to give every Earth Observation product a chain of custody anyone",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "Introducing TALA, Latitudo 40’s Earth Intelligence Copilot",
+      "link": "https://eomag.eu/introducing-tala-latitudo-40s-earth-intelligence-copilot/?utm_source=rss&utm_medium=rss&utm_campaign=introducing-tala-latitudo-40s-earth-intelligence-copilot",
+      "pubDate": "Fri, 27 Nov 2026 16:22:29 +0000",
+      "description": "Following its €2.9 million funding round, Latitudo 40 accelerates the development of TALA, an AI-powered platform built on Agentic EO and Physical AI. By orchestrating specialized AI agents, TALA transforms satellite and geospatial data into actionable insights, risk assessments and strategic recomm",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "SAGRIS.EU: a decade of Sentinel-1 radar maps of Europe, open to everyone",
+      "link": "https://eomag.eu/sagris-eu-a-decade-of-sentinel-1-radar-maps-of-europe-open-to-everyone/?utm_source=rss&utm_medium=rss&utm_campaign=sagris-eu-a-decade-of-sentinel-1-radar-maps-of-europe-open-to-everyone",
+      "pubDate": "Fri, 27 Nov 2026 16:01:55 +0000",
+      "description": "Geomatrix UAB, a Vilnius-based Earth Observation SME, has opened a re-designed SAGRIS.EU portal, offering a continental archive of composite radar maps derived from Sentinel-1 SAR images. It is built over the last five years from more than one million dual-polarisation (VV/VH) SAR scenes, processed ",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "The Tracasa Global’s 2.5-metre Super-resolution for Advanced Analytics",
+      "link": "https://eomag.eu/the-tracasa-globals-2-5-metre-super-resolution-for-advanced-analytics/?utm_source=rss&utm_medium=rss&utm_campaign=the-tracasa-globals-2-5-metre-super-resolution-for-advanced-analytics",
+      "pubDate": "Fri, 27 Nov 2026 15:42:13 +0000",
+      "description": "Tracasa Global, public company of the Government of Navarre, in Spain, and member of the European Association of Remote Sensing Companies (EARSC) since 2024, has taken this year a very significant step forward in the application of artificial intelligence techniques to geospatial information with it",
+      "feedName": "EO Mag"
+    },
     {
       "title": "Ireland to test AI-powered satellites to monitor maritime threats",
       "link": "https://www.rapporteur.com/news/ireland-to-test-ai-powered-satellites-to-monitor-maritime-threats/",
@@ -142,6 +177,13 @@
       "feedName": "European Spaceflight"
     },
     {
+      "title": "Space Solutions for Energy Challenges: Register for the Workshop",
+      "link": "https://eomag.eu/space-solutions-for-energy-challenges-register-for-the-workshop/?utm_source=rss&utm_medium=rss&utm_campaign=space-solutions-for-energy-challenges-register-for-the-workshop",
+      "pubDate": "Mon, 09 Nov 2026 10:00:00 +0000",
+      "description": "EARSC, together with ESA and IOGP, is organising the workshop “Space Solutions for Energy Challenges” in January 2027 at ESA-ESRIN in Frascati, Italy. Earth Observation (EO) is becoming part of everyday decision-making across the energy sector, from methane monitoring and asset integrity to renewabl",
+      "feedName": "EO Mag"
+    },
+    {
       "title": "Who Repairs the Internet in Wartime?",
       "link": "https://warontherocks.com/who-repairs-the-internet-in-wartime/",
       "pubDate": "Thu, 05 Nov 2026 08:30:04 +0000",
@@ -182,6 +224,20 @@
       "pubDate": "Tue, 06 Oct 2026 07:30:13 +0000",
       "description": "With the significant Israeli and U.S. military attacks against Iran in 2025 and early 2026, analysts have discussed and debated Iran&#8217;s ability to replenish its missile and drone arsenal. Since 2024, Iran has burned through thousands of ballistic missiles, cruise missiles, and one-way attack dr",
       "feedName": "War on the Rocks"
+    },
+    {
+      "title": "Save the date: CDSE User Summit 2026",
+      "link": "https://eomag.eu/save-the-date-cdse-user-summit-2026/?utm_source=rss&utm_medium=rss&utm_campaign=save-the-date-cdse-user-summit-2026",
+      "pubDate": "Tue, 14 Jul 2026 07:34:56 +0000",
+      "description": "The Copernicus Data Space Ecosystem is pleased to announce its annual user community event. Mark your calendar for the&#160;CDSE User Summit 2026&#160;taking place on&#160;Wednesday, 16 September 2026&#160;during INTERGEO 2026 in Munich. The CDSE User Summit is&#160;a hybrid event&#160;that brings&#",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "Building Higher-Quality Geospatial Datasets for AI: Lessons from Enabled Intelligence and New Capabilities from Kili Technology",
+      "link": "https://eomag.eu/building-higher-quality-geospatial-datasets-for-ai-lessons-from-enabled-intelligence-and-new-capabilities-from-kili-technology/?utm_source=rss&utm_medium=rss&utm_campaign=building-higher-quality-geospatial-datasets-for-ai-lessons-from-enabled-intelligence-and-new-capabilities-from-kili-technology",
+      "pubDate": "Thu, 09 Jul 2026 13:35:07 +0000",
+      "description": "What does mission-critical accuracy look like in practice? Enabled Intelligence, an AI technology and services provider specialising in geospatial analysis, builds models for government and commercial clients across military intelligence, disaster recovery, transportation logistics and agricultural ",
+      "feedName": "EO Mag"
     }
   ],
   "tenderItems": []
