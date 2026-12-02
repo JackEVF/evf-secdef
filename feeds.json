@@ -1,6 +1,34 @@
 {
-  "generated": "2026-11-30T18:44:43.150Z",
+  "generated": "2026-12-02T01:41:10.167Z",
   "newsItems": [
+    {
+      "title": "NRO Adds BlackSky Gen-3 Assured Access to EOCL Contract",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/01/nro-adds-blacksky-gen-3-assured-access-to-eocl-contract/",
+      "pubDate": "Tue, 01 Dec 2026 22:32:02 +0000",
+      "description": "The National Reconnaissance Office (NRO) awarded BlackSky a one-year renewal to its Electro-Optical Commercial Layer (EOCL) contract, including adding an assured access service with BlackSky’s Gen-3 satellites.  BlackSky said the [&#8230;]\nThe post NRO Adds BlackSky Gen-3 Assured Access to EOCL Cont",
+      "feedName": "Via Satellite"
+    },
+    {
+      "title": "Finding EO Partners in Africa",
+      "link": "https://eomag.eu/elementor-8569/?utm_source=rss&utm_medium=rss&utm_campaign=elementor-8569",
+      "pubDate": "Tue, 01 Dec 2026 10:49:37 +0000",
+      "description": "The African Earth Observation &#38; Geospatial Business Registry is now available on eoPAGES Africa. European organisations can use it to find collaborators for work ranging from agricultural monitoring to flood mapping. Ask a colleague who they know in a given country and you’ll probably come away ",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "From Satellite Image to Environmental Intelligence: 20 Years of EOMAP",
+      "link": "https://eomag.eu/elementor-8559/?utm_source=rss&utm_medium=rss&utm_campaign=elementor-8559",
+      "pubDate": "Tue, 01 Dec 2026 09:54:05 +0000",
+      "description": "Near Munich a passionate team has been developing award-winning Earth observation solutions since 2006. These help authorities and industry understand and protect the environment. Seefeld, November 2026. EOMAP is celebrating its 20th birthday: In 2006, physicist Dr. Thomas Heege, formerly a scientis",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "Beyond Capacity: How the Middle East Is Building Its Own Satcom Infrastructure",
+      "link": "https://www.satellitetoday.com/opinion/2026/11/30/beyond-capacity-how-the-middle-east-is-building-its-own-satcom-infrastructure/",
+      "pubDate": "Mon, 30 Nov 2026 21:22:27 +0000",
+      "description": "Historically, Middle East satellite communications followed a wholesale model: operators supplied capacity, service providers leased bandwidth, and users bought connectivity. Competition centered on footprint, availability, price, and service quality. That [&#8230;]\nThe post Beyond Capacity: How the",
+      "feedName": "Via Satellite"
+    },
     {
       "title": "Navies shouldn’t watch the sea with their warships alone",
       "link": "https://breakingdefense.com/2026/11/navies-shouldnt-watch-the-sea-with-their-warships-alone/",
@@ -79,38 +107,10 @@
       "feedName": "Euractiv"
     },
     {
-      "title": "GomSpace Awarded EUR 1.7 Million in European Defence Fund SPIDER2 Program",
-      "link": "https://satnews.com/2026/11/29/gomspace-awarded-eur-1-7-million-in-european-defence-fund-spider2-program/",
-      "pubDate": "Sun, 29 Nov 2026 21:46:37 +0000",
-      "description": "GomSpace has been awarded EUR 1.7 million (SEK 19.3 million) as a consortium partner in SPIDER2 (Space-based Persistent ISR for Defence and Europe Reinforcement – Phase 2), one of the [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
       "title": "From space to the territory: 2nd Earth Observation Use Case Ideas Competition for the Private Sector",
       "link": "https://eomag.eu/elementor-8423/?utm_source=rss&utm_medium=rss&utm_campaign=elementor-8423",
       "pubDate": "Fri, 27 Nov 2026 16:52:33 +0000",
       "description": "Earth observation is a field with multiple applications, as demonstrated by the winning projects of the second edition of the ‘Earth Observation Use Case Ideas Competition for the Private Sector’. The initiative is promoted by the Government of Catalonia within the framework of the Catalonia Space 2",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "CORAC: Poisoned Pixels – Why Earth Observation Needs Proof, Not Trust",
-      "link": "https://eomag.eu/corac-poisoned-pixels-why-earth-observation-needs-proof-not-trust/?utm_source=rss&utm_medium=rss&utm_campaign=corac-poisoned-pixels-why-earth-observation-needs-proof-not-trust",
-      "pubDate": "Fri, 27 Nov 2026 16:40:15 +0000",
-      "description": "A few pixel values, changed so slightly that no analyst would notice, can make a flood map show dry land or an AI model miss a military convoy. Prague-based CORAC Engineering developed DeepTrace under the ESA-co-funded SITH project[1] to give every Earth Observation product a chain of custody anyone",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "Introducing TALA, Latitudo 40’s Earth Intelligence Copilot",
-      "link": "https://eomag.eu/introducing-tala-latitudo-40s-earth-intelligence-copilot/?utm_source=rss&utm_medium=rss&utm_campaign=introducing-tala-latitudo-40s-earth-intelligence-copilot",
-      "pubDate": "Fri, 27 Nov 2026 16:22:29 +0000",
-      "description": "Following its €2.9 million funding round, Latitudo 40 accelerates the development of TALA, an AI-powered platform built on Agentic EO and Physical AI. By orchestrating specialized AI agents, TALA transforms satellite and geospatial data into actionable insights, risk assessments and strategic recomm",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "SAGRIS.EU: a decade of Sentinel-1 radar maps of Europe, open to everyone",
-      "link": "https://eomag.eu/sagris-eu-a-decade-of-sentinel-1-radar-maps-of-europe-open-to-everyone/?utm_source=rss&utm_medium=rss&utm_campaign=sagris-eu-a-decade-of-sentinel-1-radar-maps-of-europe-open-to-everyone",
-      "pubDate": "Fri, 27 Nov 2026 16:01:55 +0000",
-      "description": "Geomatrix UAB, a Vilnius-based Earth Observation SME, has opened a re-designed SAGRIS.EU portal, offering a continental archive of composite radar maps derived from Sentinel-1 SAR images. It is built over the last five years from more than one million dual-polarisation (VV/VH) SAR scenes, processed ",
       "feedName": "EO Mag"
     },
     {
@@ -135,13 +135,6 @@
       "feedName": "SpaceWatch Global"
     },
     {
-      "title": "Europe’s noise pollution problem won’t go quietly",
-      "link": "https://www.rapporteur.com/news/europes-noise-pollution-problem-wont-go-quietly/",
-      "pubDate": "Fri, 27 Nov 2026 05:00:08 +0000",
-      "description": "More than one in five Europeans are exposed to transport noise at levels linked to disrupted sleep and heart disease",
-      "feedName": "Euractiv"
-    },
-    {
       "title": "Thales Alenia Space to Establish Dedicated Company for Cargo Return Services",
       "link": "https://europeanspaceflight.com/thales-alenia-space-to-establish-dedicated-company-for-cargo-return-services/",
       "pubDate": "Thu, 26 Nov 2026 13:13:32 +0000",
@@ -163,39 +156,11 @@
       "feedName": "SpaceWatch Global"
     },
     {
-      "title": "Delivery of first MV-75 for testing officially delayed amid funding setbacks: Army",
-      "link": "https://breakingdefense.com/2026/11/delivery-of-first-mv-75-for-testing-officially-delayed-amid-funding-setbacks-army/",
-      "pubDate": "Wed, 25 Nov 2026 18:15:00 +0000",
-      "description": "A funding shortfall disrupted communications between the Army and Bell, pushing the service past its original delivery target as officials work to establish a revised schedule.\n",
-      "feedName": "Breaking Defense"
-    },
-    {
-      "title": "Israel increases defense budget by $5 billion as concerns continue over future funding",
-      "link": "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding/",
-      "pubDate": "Wed, 25 Nov 2026 17:30:00 +0000",
-      "description": "Israel has scrambled several times this year to increase its defense spending, at the cost of other priorities. \n",
-      "feedName": "Breaking Defense"
-    },
-    {
-      "title": "First Dark Eagle hypersonic battery ‘fully fielded,’ Lozano says",
-      "link": "https://breakingdefense.com/2026/11/first-dark-eagle-hypersonic-battery-fully-fielded-lozano-says/",
-      "pubDate": "Wed, 25 Nov 2026 13:45:00 +0000",
-      "description": "Though the three-star would not share when the first battery was fully fielded, the news comes after the program has faced years of delays. \n",
-      "feedName": "Breaking Defense"
-    },
-    {
       "title": "BlackSky Acquires Data Science Firm EpochGeo",
       "link": "https://payloadspace.com/blacksky-acquires-data-science-firm-epochgeo/",
       "pubDate": "Wed, 25 Nov 2026 13:30:00 +0000",
-      "description": "BlackSky ($BKSY) announced its acquisition of geospatial data science firm EpochGeo yesterday, which will merge EpochGeo’s AI/ML capabilities with BlackSky’s existing constellation and analytics tools.\nThe post BlackSky Acquires Data Science Firm EpochGeo appeared first on Payload.\n",
+      "description": "BlackSky ($BKSY) announced its acquisition of geospatial data science firm EpochGeo yesterday, which will merge EpochGeo��s AI/ML capabilities with BlackSky’s existing constellation and analytics tools.\nThe post BlackSky Acquires Data Science Firm EpochGeo appeared first on Payload.\n",
       "feedName": "Payload Space"
-    },
-    {
-      "title": "#SpaceWatchGL Opinion: Europe Cannot Rearm Its Way Out of Communications Dependency",
-      "link": "https://spacewatch.global/2026/11/spacewatchgl-opinion-europe-cannot-rearm-its-way-out-of-communications-dependency/",
-      "pubDate": "Wed, 25 Nov 2026 09:00:00 +0000",
-      "description": " Written by Lukas Tilly.  As Europe accelerates its defence spending, control over critical communications infrastructure remains a strategic vulnerability. Lukas Tilly examines how European satellite communications capabilities, coordinated procurement and interoperability can reduce external depen",
-      "feedName": "SpaceWatch Global"
     },
     {
       "title": "CIA, ODNI unclassified intelligence system hacked",
@@ -203,13 +168,6 @@
       "pubDate": "Tue, 24 Nov 2026 17:46:00 -0500",
       "description": "A person familiar with the matter confirmed the breach, while a second said the disruption was resolved and did not affect classified systems.",
       "feedName": "Defense One"
-    },
-    {
-      "title": "UK’s MI5 warns local defense firms of Russian sabotage risk  ",
-      "link": "https://breakingdefense.com/2026/11/uks-mi5-warns-local-defense-firms-of-russian-sabotage-risk/",
-      "pubDate": "Tue, 24 Nov 2026 19:29:09 +0000",
-      "description": "The alert urges industry to respond immediately and &#8220;reduce opportunities for hostile actors to identify your organisation or people as targets, conduct hostile reconnaissance, and attack people, sites or operations.&#8221;\n",
-      "feedName": "Breaking Defense"
     },
     {
       "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
