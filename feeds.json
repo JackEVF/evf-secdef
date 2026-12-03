@@ -1,12 +1,40 @@
 {
-  "generated": "2026-12-02T01:41:10.167Z",
+  "generated": "2026-12-03T06:37:37.198Z",
   "newsItems": [
     {
-      "title": "NRO Adds BlackSky Gen-3 Assured Access to EOCL Contract",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/01/nro-adds-blacksky-gen-3-assured-access-to-eocl-contract/",
-      "pubDate": "Tue, 01 Dec 2026 22:32:02 +0000",
-      "description": "The National Reconnaissance Office (NRO) awarded BlackSky a one-year renewal to its Electro-Optical Commercial Layer (EOCL) contract, including adding an assured access service with BlackSky’s Gen-3 satellites.  BlackSky said the [&#8230;]\nThe post NRO Adds BlackSky Gen-3 Assured Access to EOCL Cont",
+      "title": "Cisco to Work With Thales in Major European Space Compute Deal",
+      "link": "https://www.satellitetoday.com/technology/2026/12/02/cisco-to-work-with-thales-in-major-european-space-compute-deal/",
+      "pubDate": "Wed, 02 Dec 2026 20:47:54 +0000",
+      "description": "In a major space infrastructure announcement in Europe, Cisco and Thales Alenia Space will develop what they claim is Europe’s first secure, resilient and energy efficient space computing infrastructure. The [&#8230;]\nThe post Cisco to Work With Thales in Major European Space Compute Deal appeared f",
       "feedName": "Via Satellite"
+    },
+    {
+      "title": "Israeli defense giants announce partnerships with Morocco’s Al Nasr Industries",
+      "link": "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/",
+      "pubDate": "Wed, 02 Dec 2026 18:14:49 +0000",
+      "description": "The announcements come as Morocco and Israel have become increasingly close partners in the wake of Morocco joining the Abraham Accords in 2020.\n",
+      "feedName": "Breaking Defense"
+    },
+    {
+      "title": "A Decision-Driven Agentic AI Framework for Earth Observation: A Flood Response Demonstrator",
+      "link": "https://eomag.eu/elementor-8597/?utm_source=rss&utm_medium=rss&utm_campaign=elementor-8597",
+      "pubDate": "Wed, 02 Dec 2026 12:38:30 +0000",
+      "description": "From Earth Observation to flood response decisions Effective disaster response requires more than identifying affected areas from satellite imagery. To bridge the gap between Earth Observation (EO) and operational decision-making, Indra Space has developed a decision-driven Agentic AI framework. Usi",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "China’s Reported Orbital Weapons Test Raises Concerns Over Space Security",
+      "link": "https://spacewatch.global/2026/12/chinas-reported-orbital-weapons-test-raises-concerns-over-space-security/",
+      "pubDate": "Wed, 02 Dec 2026 07:00:00 +0000",
+      "description": "China has reportedly tested a new space weapon in low-Earth orbit, raising further concerns about the militarization of space and the vulnerability of satellites to attacks in orbit. According to a Reuters report citing four people familiar with the matter, the test took place in late October 2026.",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "Meridian Space UK Wins its First ESA Contract",
+      "link": "https://payloadspace.com/meridian-space-uk-wins-its-first-esa-contract/",
+      "pubDate": "Wed, 02 Dec 2026 06:00:00 +0000",
+      "description": "Europe is doing everything it can to build satcom networks without relying on the US—even if it means betting on a recently patriated startup.\nThe post Meridian Space UK Wins its First ESA Contract appeared first on Payload.\n",
+      "feedName": "Payload Space"
     },
     {
       "title": "Finding EO Partners in Africa",
@@ -21,20 +49,6 @@
       "pubDate": "Tue, 01 Dec 2026 09:54:05 +0000",
       "description": "Near Munich a passionate team has been developing award-winning Earth observation solutions since 2006. These help authorities and industry understand and protect the environment. Seefeld, November 2026. EOMAP is celebrating its 20th birthday: In 2006, physicist Dr. Thomas Heege, formerly a scientis",
       "feedName": "EO Mag"
-    },
-    {
-      "title": "Beyond Capacity: How the Middle East Is Building Its Own Satcom Infrastructure",
-      "link": "https://www.satellitetoday.com/opinion/2026/11/30/beyond-capacity-how-the-middle-east-is-building-its-own-satcom-infrastructure/",
-      "pubDate": "Mon, 30 Nov 2026 21:22:27 +0000",
-      "description": "Historically, Middle East satellite communications followed a wholesale model: operators supplied capacity, service providers leased bandwidth, and users bought connectivity. Competition centered on footprint, availability, price, and service quality. That [&#8230;]\nThe post Beyond Capacity: How the",
-      "feedName": "Via Satellite"
-    },
-    {
-      "title": "Navies shouldn’t watch the sea with their warships alone",
-      "link": "https://breakingdefense.com/2026/11/navies-shouldnt-watch-the-sea-with-their-warships-alone/",
-      "pubDate": "Mon, 30 Nov 2026 18:19:41 +0000",
-      "description": "[Sponsored] Persistent ISR is an operational task crewed ships are asked to perform constantly, and one that uncrewed systems can increasingly deal with particularly in contested areas.\n",
-      "feedName": "Breaking Defense"
     },
     {
       "title": "Europe’s centre-left disintegrates",
@@ -73,17 +87,10 @@
     },
     {
       "title": "A new dimension for Border mapping: putting CO3D data to the test",
-      "link": "https://eomag.eu/elementor-8471/?utm_source=rss&utm_medium=rss&utm_campaign=elementor-8471",
+      "link": "https://eomag.eu/a-new-dimension-for-border-mapping-putting-co3d-data-to-the-test/?utm_source=rss&utm_medium=rss&utm_campaign=a-new-dimension-for-border-mapping-putting-co3d-data-to-the-test",
       "pubDate": "Mon, 30 Nov 2026 15:19:51 +0000",
       "description": "How could next-generation 3D satellite data make border mapping faster, more accurate and less costly? IGN FI and GEOFIT are joining forces to explore the potential of CO3D, the new satellite constellation developed by CNES and Airbus Defence and Space. Selected as one of only four demonstrators und",
       "feedName": "EO Mag"
-    },
-    {
-      "title": "WISeSat.Space and FOSSA Systems Complete FOSSASAT-2E27 In-Orbit Commissioning",
-      "link": "https://satnews.com/2026/11/30/wisesat-space-and-fossa-systems-complete-fossasat-2e27-in-orbit-commissioning/",
-      "pubDate": "Mon, 30 Nov 2026 15:11:45 +0000",
-      "description": "On Monday, Nov. 30, 2026, WISeSat.Space and FOSSA Systems announced the completion of in-orbit commissioning for key systems aboard the FOSSASAT-2E27 satellite in low Earth orbit (LEO). Developed and operated [&#8230;]",
-      "feedName": "Satnews"
     },
     {
       "title": "Hera First Pictures – Holger Krag on the Crater, the Boulders and What Hera Still Has to Measure",
@@ -98,27 +105,6 @@
       "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
       "description": "From the unveiling of Hera's first pictures in Berlin, ESA's Dietmar Pilz joins Torsten Kriening to trace planetary defence from a seemingly outlandish idea two decades ago to Didymos - the NASA partnership, a launch that beat a storm on a 10% forecast, and why Europe proving it can do this matters.",
       "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "EU-Israel relations poised for a reset",
-      "link": "https://www.rapporteur.com/news/eu-israel-relations-poised-for-a-reset/",
-      "pubDate": "Mon, 30 Nov 2026 03:00:04 +0000",
-      "description": "A thaw is on the way if Yair Lapid becomes foreign minister",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "From space to the territory: 2nd Earth Observation Use Case Ideas Competition for the Private Sector",
-      "link": "https://eomag.eu/elementor-8423/?utm_source=rss&utm_medium=rss&utm_campaign=elementor-8423",
-      "pubDate": "Fri, 27 Nov 2026 16:52:33 +0000",
-      "description": "Earth observation is a field with multiple applications, as demonstrated by the winning projects of the second edition of the ‘Earth Observation Use Case Ideas Competition for the Private Sector’. The initiative is promoted by the Government of Catalonia within the framework of the Catalonia Space 2",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "Ireland to test AI-powered satellites to monitor maritime threats",
-      "link": "https://www.rapporteur.com/news/ireland-to-test-ai-powered-satellites-to-monitor-maritime-threats/",
-      "pubDate": "Fri, 27 Nov 2026 15:36:34 +0000",
-      "description": "Irish Defence Forces join forces with Dublin-based space technology company Ubotica",
-      "feedName": "Euractiv"
     },
     {
       "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
@@ -142,24 +128,10 @@
       "feedName": "European Spaceflight"
     },
     {
-      "title": "Hera Reveals Stadium-Sized Crater as it Moves Closer to DART-Impacted Asteroid",
-      "link": "https://spacewatch.global/2026/11/hera-reveals-stadium-sized-crater-as-it-moves-closer-to-dart-impacted-asteroid/",
-      "pubDate": "Thu, 26 Nov 2026 07:00:00 +0000",
-      "description": "Following its arrival at the Didymos binary asteroid system on 4 November 2026, ESA's Hera mission has revealed new details about the impact of NASA's Double Asteroid Redirection Test (DART) spacecraft on Dimorphos, including a stadium-sized crater and significant changes to the asteroid's rotation.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "ArkEdge Space Joins Consortium to Develop Remote Sensing Technology for Vessel Emissions Monitoring",
-      "link": "https://spacewatch.global/2026/11/arkedge-space-joins-consortium-to-develop-remote-sensing-technology-for-vessel-emissions-monitoring/",
-      "pubDate": "Thu, 26 Nov 2026 07:00:00 +0000",
-      "description": "ArkEdge Space has joined a consortium of eight organizations developing remote sensing technology to measure and visualize greenhouse gas emissions from vessels, with the longer-term possibility of extending observations to satellites.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "BlackSky Acquires Data Science Firm EpochGeo",
       "link": "https://payloadspace.com/blacksky-acquires-data-science-firm-epochgeo/",
       "pubDate": "Wed, 25 Nov 2026 13:30:00 +0000",
-      "description": "BlackSky ($BKSY) announced its acquisition of geospatial data science firm EpochGeo yesterday, which will merge EpochGeo��s AI/ML capabilities with BlackSky’s existing constellation and analytics tools.\nThe post BlackSky Acquires Data Science Firm EpochGeo appeared first on Payload.\n",
+      "description": "BlackSky ($BKSY) announced its acquisition of geospatial data science firm EpochGeo yesterday, which will merge EpochGeo’s AI/ML capabilities with BlackSky’s existing constellation and analytics tools.\nThe post BlackSky Acquires Data Science Firm EpochGeo appeared first on Payload.\n",
       "feedName": "Payload Space"
     },
     {
