@@ -1,19 +1,47 @@
 {
-  "generated": "2026-12-04T14:31:01.039Z",
+  "generated": "2026-12-05T15:22:27.848Z",
   "newsItems": [
+    {
+      "title": "Greece starts seismic surveys into landmark gas project",
+      "link": "https://www.rapporteur.com/news/greece-starts-seismic-surveys-into-landmark-gas-project/",
+      "pubDate": "Sat, 05 Dec 2026 11:44:52 +0000",
+      "description": "Athens seeks to become a regional gas hub as wars in Iran and Ukraine disrupt global energy supplies",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
+      "link": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
+      "pubDate": "Sat, 05 Dec 2026 06:00:50 +0000",
+      "description": "The European Space Agency (ESA) will ask its member states to approve the redirection of €260 million in existing funding to support a new set of exploration priorities. The funding will be drawn from three existing exploration programmes in which resources have been freed up as a result of decision",
+      "feedName": "European Spaceflight"
+    },
+    {
+      "title": "SpaceX Launches MDA Space’s Chorus SAR Mission",
+      "link": "https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission/",
+      "pubDate": "Fri, 04 Dec 2026 18:17:36 +0000",
+      "description": "SpaceX launched two synthetic aperture radar (SAR) satellites on Friday morning for MDA Space’s Chorus constellation, along with three rideshare payloads.  The pair — one X-band SAR satellite and one [&#8230;]\nThe post SpaceX Launches MDA Space&#8217;s Chorus SAR Mission appeared first on Via Satell",
+      "feedName": "Via Satellite"
+    },
+    {
+      "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
+      "link": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
+      "pubDate": "Fri, 04 Dec 2026 15:04:15 +0000",
+      "description": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framewo",
+      "feedName": "European Spaceflight"
+    },
+    {
+      "title": "Irish health minister faces no-confidence vote before EU talks",
+      "link": "https://www.rapporteur.com/news/irish-health-minister-faces-no-confidence-vote-before-eu-talks/",
+      "pubDate": "Fri, 04 Dec 2026 14:42:33 +0000",
+      "description": "Carroll MacNeill is accused of pressuring a hospital chief over staffing shortages",
+      "feedName": "Euractiv"
+    },
     {
       "title": "#SpaceWatchGL Analysis: The €260 Million Decision Facing Europe in Rome",
       "link": "https://spacewatch.global/2026/12/spacewatchgl-analysis-the-e260-million-decision-facing-europe-in-rome/",
       "pubDate": "Fri, 04 Dec 2026 10:00:00 +0000",
       "description": "ESA wants ministers in Rome to redirect €260 million, stranded by US decisions on Gateway and Mars Sample Return, into a European crew vehicle, lunar robotics and the ESM. Torsten Kriening argues that astronauts could be the pathfinder for Kourou's long-needed second Ariane 6 launch pad, and lists t",
       "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "Digital tax is ‘peanuts’ for Big Tech, EU competition chief says",
-      "link": "https://www.politico.eu/article/tech-tax-is-peanuts-for-big-tech-eu-competition-chief-says/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "pubDate": "Fri, 04 Dec 2026 09:50:25 +0000",
-      "description": "\"Let’s not blink,\" Teresa Ribera says as EU prepares 3% tax on tech giants.",
-      "feedName": "Politico Europe"
     },
     {
       "title": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
@@ -91,20 +119,6 @@
       "pubDate": "Thu, 03 Dec 2026 07:00:00 +0000",
       "description": "Meridian Space has secured its first contract with the European Space Agency  to develop the ground infrastructure for a satellite communications system integrating low Earth orbit satellites with terrestrial 5G networks.",
       "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "Cisco to Work With Thales in Major European Space Compute Deal",
-      "link": "https://www.satellitetoday.com/technology/2026/12/02/cisco-to-work-with-thales-in-major-european-space-compute-deal/",
-      "pubDate": "Wed, 02 Dec 2026 20:47:54 +0000",
-      "description": "In a major space infrastructure announcement in Europe, Cisco and Thales Alenia Space will develop what they claim is Europe’s first secure, resilient and energy efficient space computing infrastructure. The [&#8230;]\nThe post Cisco to Work With Thales in Major European Space Compute Deal appeared f",
-      "feedName": "Via Satellite"
-    },
-    {
-      "title": "Israeli defense giants announce partnerships with Morocco’s Al Nasr Industries",
-      "link": "https://breakingdefense.com/2026/12/israeli-defense-giants-announce-partnerships-with-moroccos-al-nasr-industries/",
-      "pubDate": "Wed, 02 Dec 2026 18:14:49 +0000",
-      "description": "The announcements come as Morocco and Israel have become increasingly close partners in the wake of Morocco joining the Abraham Accords in 2020.\n",
-      "feedName": "Breaking Defense"
     },
     {
       "title": "A Decision-Driven Agentic AI Framework for Earth Observation: A Flood Response Demonstrator",
