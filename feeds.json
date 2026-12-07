@@ -1,25 +1,53 @@
 {
-  "generated": "2026-12-06T15:25:17.663Z",
+  "generated": "2026-12-07T18:49:08.012Z",
   "newsItems": [
     {
-      "title": "Israel says it killed Hamas military chief in Gaza strike",
-      "link": "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "pubDate": "Sun, 06 Dec 2026 09:51:42 +0000",
-      "description": "Nafez Sabih was the fifth leader of Hamas' military wing since the war in Gaza began in October 2023. ",
-      "feedName": "Politico Europe"
+      "title": "EXCLUSIVE: Irish health minister to miss EU meeting",
+      "link": "https://www.rapporteur.com/news/irish-health-minister-to-miss-eu-meeting-as-no-confidence-vote-looms/",
+      "pubDate": "Mon, 07 Dec 2026 16:43:09 +0000",
+      "description": "Lithuania's health minister will deputise instead at the EPSCO health Council set to take place on Tuesday",
+      "feedName": "Euractiv"
     },
     {
-      "title": "Security Sunday: Machtwechsel in Israel – was ändert sich in Nahost? Mit Melody Sucharewicz",
-      "link": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-machtwechsel-in-israel-was-andert-sich-in-nahost-mit-melody-sucharewicz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "pubDate": "Sun, 06 Dec 2026 04:10:00 +0000",
-      "description": "Präsentiert von YouTube.",
-      "feedName": "Politico Europe"
+      "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
+      "link": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
+      "pubDate": "Mon, 07 Dec 2026 14:52:28 +0000",
+      "description": "French Minister of the Armed Forces Catherine Vautrin has awarded European Space Agency (ESA) astronaut Sophie Adenot the Gold Medal for National Defence in recognition of her record-breaking Epsilon mission aboard the International Space Station (ISS). In a 7 December social media post, Vautrin ann",
+      "feedName": "European Spaceflight"
     },
     {
-      "title": "ICEYE Launches Three SAR Satellites Including MDA CHORUS X-Band Spacecraft",
-      "link": "https://satnews.com/2026/12/05/iceye-launches-three-sar-satellites-including-mda-chorus-x-band-spacecraft/",
-      "pubDate": "Sat, 05 Dec 2026 20:20:42 +0000",
-      "description": "On Friday, Dec. 4, 2026, ICEYE announced the launch and deployment of three synthetic aperture radar (SAR) satellites—one X-band radar spacecraft for MDA Space&#8217;s MDA CHORUS constellation and two additional [&#8230;]",
+      "title": "EUCOM deputy commander: Hybrid attacks require ‘unified response’ from NATO allies",
+      "link": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/",
+      "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
+      "description": "There is obviously “an ongoing [hybrid warfare] campaign that is oriented very deliberately at disrupting the unity of the NATO alliance,&#8221; said Lt. Gen. Curtis Taylor, deputy commander of US European Command.\n",
+      "feedName": "Breaking Defense"
+    },
+    {
+      "title": "How Iran Adapts to an Increasingly Hostile Iraq",
+      "link": "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/",
+      "pubDate": "Mon, 07 Dec 2026 08:30:03 +0000",
+      "description": "Iran&#8217;s influence in Iraq is showing signs of diminishment, but so far Tehran still holds the strategic upper hand, carefully managing the boundary between confrontation and negative peace between Baghdad and Iran&#8217;s powerful Shiite militia allies. Since the U.S.-Israeli war against Iran s",
+      "feedName": "War on the Rocks"
+    },
+    {
+      "title": "ICEYE Expands SAR Constellations With Three New Satellites, Including One for MDA CHORUS",
+      "link": "https://spacewatch.global/2026/12/iceye-expands-sar-constellations-with-three-new-satellites-including-one-for-mda-chorus/",
+      "pubDate": "Mon, 07 Dec 2026 07:00:00 +0000",
+      "description": "ICEYE has successfully launched three new synthetic aperture radar satellites, expanding its satellite fleet for Earth observation and intelligence services. One of the satellites was supplied to MDA Space for integration into its MDA CHORUS Earth observation constellation, while the other two will ",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "Eisenkot ready to unseat Netanyahu",
+      "link": "https://www.rapporteur.com/news/eisenkot-ready-to-unseat-netanyahu/",
+      "pubDate": "Sun, 06 Dec 2026 21:26:07 +0000",
+      "description": "Eisenkot has appealed to liberal voters while pledging to maintain Israeli control over the occupied West Bank",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "EU Competitiveness Council Endorses 86 Percent Budget Boost for EUSPA",
+      "link": "https://satnews.com/2026/12/06/eu-competitiveness-council-endorses-86-percent-budget-boost-for-euspa/",
+      "pubDate": "Sun, 06 Dec 2026 16:14:08 +0000",
+      "description": "On Friday, Dec. 4, 2026, in Brussels, the European Union (EU) Competitiveness Council approved the latest regulation text endorsing an 86 percent budget increase—to $1.06 billion—for the European Union Agency [&#8230;]",
       "feedName": "Satnews"
     },
     {
@@ -93,13 +121,6 @@
       "feedName": "Euractiv"
     },
     {
-      "title": "Thales Alenia Space and Cisco Team on European Orbital Data Center System",
-      "link": "https://satnews.com/2026/12/03/thales-alenia-space-and-cisco-team-on-european-orbital-data-center-system/",
-      "pubDate": "Thu, 03 Dec 2026 15:26:43 +0000",
-      "description": "On Wednesday, Dec. 2, 2026, Thales Alenia Space and Cisco announced a strategic collaboration to develop a European orbital data center system targeted for full operation in the early 2030s, [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
       "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
       "link": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
       "pubDate": "Thu, 03 Dec 2026 14:01:21 +0000",
@@ -126,13 +147,6 @@
       "pubDate": "Thu, 03 Dec 2026 11:16:46 +0000",
       "description": "The European Earth Observation Industry Survey 2026 is out: the sector passes €3 billion in revenue The 11th edition of the European Earth Observation Industry Survey, developed with the support of the European Space Agency (ESA), shows a sector that has just crossed a symbolic line. For the first t",
       "feedName": "EO Mag"
-    },
-    {
-      "title": "European Commission rocked by fresh IT outages",
-      "link": "https://www.rapporteur.com/news/european-commission-rocked-by-fresh-it-outages/",
-      "pubDate": "Thu, 03 Dec 2026 09:40:31 +0000",
-      "description": "The major disruption comes after the EU executive suffered a cyberattack in October ",
-      "feedName": "Euractiv"
     },
     {
       "title": "Meridian Space Secures First ESA Contract to Advance Europe’s 5G Satellite Connectivity",
@@ -205,32 +219,11 @@
       "feedName": "EO Mag"
     },
     {
-      "title": "Hera First Pictures – Holger Krag on the Crater, the Boulders and What Hera Still Has to Measure",
-      "link": "https://spacewatch.global/2026/11/hera-first-pictures-holger-krag-on-the-crater-the-boulders-and-what-hera-still-has-to-measure/",
-      "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
-      "description": "From the unveiling of Hera's first pictures in Berlin, ESA's Holger Krag joins Torsten Kriening to describe a moon barely recognisable four years after DART - a large crater, a changed orbit and attitude, and hundreds of orbiting boulders - and explains why measuring mass and composition is what mak",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "Hera First Pictures – Dietmar Pilz of ESA on Why the Dinosaurs Needed a Space Programme",
-      "link": "https://spacewatch.global/2026/11/hera-first-pictures-dietmar-pilz-of-esa-on-why-the-dinosaurs-needed-a-space-programme/",
-      "pubDate": "Mon, 30 Nov 2026 14:00:00 +0000",
-      "description": "From the unveiling of Hera's first pictures in Berlin, ESA's Dietmar Pilz joins Torsten Kriening to trace planetary defence from a seemingly outlandish idea two decades ago to Didymos - the NASA partnership, a launch that beat a storm on a 10% forecast, and why Europe proving it can do this matters.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
       "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
       "pubDate": "Fri, 27 Nov 2026 15:35:22 +0000",
       "description": "\nParis, France &#124; November 2026 — Novaspace’s Space Defense &#38; Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting [&#8230;]\nThe post Governments Invest $71.8B in Space Defense as Militarizatio",
       "feedName": "SpaceNews"
-    },
-    {
-      "title": "Thales Alenia Space to Establish Dedicated Company for Cargo Return Services",
-      "link": "https://europeanspaceflight.com/thales-alenia-space-to-establish-dedicated-company-for-cargo-return-services/",
-      "pubDate": "Thu, 26 Nov 2026 13:13:32 +0000",
-      "description": "Thales Alenia Space is planning to establish a dedicated company to support the development and commercialisation of its proposed space station cargo transportation service. In a joint statement published on 13 November, Italian trade unions FIM, FIOM and UILM detailed the outcome of a meeting with ",
-      "feedName": "European Spaceflight"
     },
     {
       "title": "CIA, ODNI unclassified intelligence system hacked",
