@@ -1,6 +1,41 @@
 {
-  "generated": "2026-12-07T18:49:08.012Z",
+  "generated": "2026-12-08T17:53:39.830Z",
   "newsItems": [
+    {
+      "title": "Army tests AI targeting system to down drones in CENTCOM",
+      "link": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
+      "pubDate": "Tue, 08 Dec 2026 13:45:00 +0000",
+      "description": "The “big lesson learned” from exercises is “there needs to be a way to try to automate drone defeat,” said Nolan White, an engineer at the Army’s C5ISR Center.\n",
+      "feedName": "Breaking Defense"
+    },
+    {
+      "title": "SeaK: Automated Coastal Change Detection for Croatia’s Inspection Services",
+      "link": "https://eomag.eu/seak-automated-coastal-change-detection-for-croatias-inspection-services/?utm_source=rss&utm_medium=rss&utm_campaign=seak-automated-coastal-change-detection-for-croatias-inspection-services",
+      "pubDate": "Tue, 08 Dec 2026 11:03:38 +0000",
+      "description": "Croatia’s coast is well protected on paper, detecting the violations is the hard part. SeaK screens the coast from Sentinel-2 and PlanetScope imagery, classifies each change as a transition between cover classes, and hands inspectors a location, a date range and a described intervention. Built by Oi",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "BUDGET BRIEF: Gifts for Italy",
+      "link": "https://www.rapporteur.com/news/budget-brief-gifts-for-italy/",
+      "pubDate": "Tue, 08 Dec 2026 11:00:21 +0000",
+      "description": "New ‘nego box’, Irish digital tax takedown, ETS exclusive and more",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "#SpaceWatchGL Analysis: War-readiness by 2029? Germany’s offensive space ambitions and the European architecture question",
+      "link": "https://spacewatch.global/2026/12/spacewatch-analysis-war-readiness-by-2029-germanys-offensive-space-ambitions-and-the-european-architecture-question/",
+      "pubDate": "Tue, 08 Dec 2026 09:00:00 +0000",
+      "description": " Written by K.-P. Ludwig.  Germany’s reported €6.7 billion military space procurement package could mark a turning point in European space security. As Germany considers offensive counter-space capabilities, questions emerge over strategic coordination, industrial fragmentation and the potential for",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "ESA-Supported OrbFIX Demonstrates Galileo High Accuracy Service in Orbit",
+      "link": "https://spacewatch.global/2026/12/esa-supported-orbfix-demonstrates-galileo-high-accuracy-service-in-orbit/",
+      "pubDate": "Tue, 08 Dec 2026 07:00:00 +0000",
+      "description": "ESA-supported OrbFIX, a satellite navigation receiver developed by Romanian space technology company InSpace Engineering, has demonstrated the use of Europe's Galileo High Accuracy Service (HAS) for precise positioning in low Earth orbit. ",
+      "feedName": "SpaceWatch Global"
+    },
     {
       "title": "EXCLUSIVE: Irish health minister to miss EU meeting",
       "link": "https://www.rapporteur.com/news/irish-health-minister-to-miss-eu-meeting-as-no-confidence-vote-looms/",
@@ -44,13 +79,6 @@
       "feedName": "Euractiv"
     },
     {
-      "title": "EU Competitiveness Council Endorses 86 Percent Budget Boost for EUSPA",
-      "link": "https://satnews.com/2026/12/06/eu-competitiveness-council-endorses-86-percent-budget-boost-for-euspa/",
-      "pubDate": "Sun, 06 Dec 2026 16:14:08 +0000",
-      "description": "On Friday, Dec. 4, 2026, in Brussels, the European Union (EU) Competitiveness Council approved the latest regulation text endorsing an 86 percent budget increase—to $1.06 billion—for the European Union Agency [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
       "title": "Greece starts seismic surveys into landmark gas project",
       "link": "https://www.rapporteur.com/news/greece-starts-seismic-surveys-into-landmark-gas-project/",
       "pubDate": "Sat, 05 Dec 2026 11:44:52 +0000",
@@ -79,13 +107,6 @@
       "feedName": "European Spaceflight"
     },
     {
-      "title": "Irish health minister faces no-confidence vote before EU talks",
-      "link": "https://www.rapporteur.com/news/irish-health-minister-faces-no-confidence-vote-before-eu-talks/",
-      "pubDate": "Fri, 04 Dec 2026 14:42:33 +0000",
-      "description": "Carroll MacNeill is accused of pressuring a hospital chief over staffing shortages",
-      "feedName": "Euractiv"
-    },
-    {
       "title": "#SpaceWatchGL Analysis: The €260 Million Decision Facing Europe in Rome",
       "link": "https://spacewatch.global/2026/12/spacewatchgl-analysis-the-e260-million-decision-facing-europe-in-rome/",
       "pubDate": "Fri, 04 Dec 2026 10:00:00 +0000",
@@ -100,39 +121,11 @@
       "feedName": "Payload Space"
     },
     {
-      "title": "FIREPOWER: EIB, partners to unveil two new defence funds",
-      "link": "https://www.rapporteur.com/news/firepower-eib-partners-to-unveil-two-new-defence-funds/",
-      "pubDate": "Fri, 04 Dec 2026 06:51:05 +0000",
-      "description": "In today's edition: cyber defence, MFF, energy infrastructure",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "Consumers brace for higher food prices",
-      "link": "https://www.rapporteur.com/news/consumers-brace-for-higher-food-prices/",
-      "pubDate": "Fri, 04 Dec 2026 03:00:36 +0000",
-      "description": "Higher energy costs, trade disruptions and drought are likely to push up grocery bills in 2027",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "The EU’s special instruments of war",
-      "link": "https://www.rapporteur.com/news/the-eus-special-instruments-of-war/",
-      "pubDate": "Thu, 03 Dec 2026 17:00:14 +0000",
-      "description": "Also, in tonight’s edition: Russian visas, defence spending and AfD nearing power ",
-      "feedName": "Euractiv"
-    },
-    {
       "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
       "link": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
       "pubDate": "Thu, 03 Dec 2026 14:01:21 +0000",
       "description": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability cou",
       "feedName": "European Spaceflight"
-    },
-    {
-      "title": "No more cuts to EU defence spending, budget chief warns",
-      "link": "https://www.rapporteur.com/news/no-more-cuts-to-eu-defence-spending-budget-chief-warns/",
-      "pubDate": "Thu, 03 Dec 2026 12:07:27 +0000",
-      "description": "European taxpayers will pay more if Russia wins, Serafin warns",
-      "feedName": "Euractiv"
     },
     {
       "title": "EXPANDEO 2027: Image Contest",
@@ -209,13 +202,6 @@
       "link": "https://eomag.eu/eo4wind-advancing-offshore-wind-farm-wake-characterisation-through-satellite-earth-observation/?utm_source=rss&utm_medium=rss&utm_campaign=eo4wind-advancing-offshore-wind-farm-wake-characterisation-through-satellite-earth-observation",
       "pubDate": "Mon, 30 Nov 2026 15:43:49 +0000",
       "description": "Offshore wind farm wake effects reduce wind speeds and energy production, creating financial risks for developers and operators. Understanding these effects is essential for improving energy yield assessments and supporting informed investment decisions. Through the EO4WIND project, TechWorks Marine",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "Empowering African Space Ecosystem",
-      "link": "https://eomag.eu/empowering-african-space-ecosystem/?utm_source=rss&utm_medium=rss&utm_campaign=empowering-african-space-ecosystem",
-      "pubDate": "Mon, 30 Nov 2026 15:25:04 +0000",
-      "description": "Earth observation is helping governments and organisations turn environmental data into informed decisions, supporting sustainable development and more inclusive, resilient growth. By delivering accurate, timely and cost-effective information, it strengthens natural resource management, urban planni",
       "feedName": "EO Mag"
     },
     {
