@@ -1,12 +1,40 @@
 {
-  "generated": "2026-12-08T17:53:39.830Z",
+  "generated": "2026-12-09T20:15:34.042Z",
   "newsItems": [
     {
-      "title": "Army tests AI targeting system to down drones in CENTCOM",
-      "link": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
-      "pubDate": "Tue, 08 Dec 2026 13:45:00 +0000",
-      "description": "The “big lesson learned” from exercises is “there needs to be a way to try to automate drone defeat,” said Nolan White, an engineer at the Army’s C5ISR Center.\n",
-      "feedName": "Breaking Defense"
+      "title": "Finding the gaps in space situational awareness",
+      "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
+      "pubDate": "Wed, 09 Dec 2026 18:01:26 +0000",
+      "description": "\nIn this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and [&#8230;]\nThe post Finding the gaps in space situational awareness appeared first on SpaceNews.\n",
+      "feedName": "SpaceNews"
+    },
+    {
+      "title": "Parliament’s pro-EU groups agree to push for European Defence Semester",
+      "link": "https://www.rapporteur.com/news/parliaments-pro-eu-groups-agree-to-push-for-european-defence-semester/",
+      "pubDate": "Wed, 09 Dec 2026 15:02:59 +0000",
+      "description": "Modelled on the European Semester, it will monitor national defence spending",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "Rethinking European Collective Defense, Without Relying as Much on America",
+      "link": "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/",
+      "pubDate": "Wed, 09 Dec 2026 08:30:52 +0000",
+      "description": "With increasing threats, sabotage, and disruptions traceable to Russia, Europeans increasingly wonder if they are living in peace anymore. Whether it is drones entering allied airspace or carrying explosives into the Leipzig airport of Leipzig in Germany, the threat has become increasingly tangible.",
+      "feedName": "War on the Rocks"
+    },
+    {
+      "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
+      "link": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
+      "pubDate": "Wed, 09 Dec 2026 07:16:54 +0000",
+      "description": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE confirmed that its Italian subsidiary, Iris 2, had submitted its offer document to ",
+      "feedName": "European Spaceflight"
+    },
+    {
+      "title": "NATO DIANA Picks 6 Technologies for In-Orbit Demonstration Mission ",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/08/nato-diana-picks-6-technologies-for-in-orbit-demonstration-mission/",
+      "pubDate": "Tue, 08 Dec 2026 22:43:47 +0000",
+      "description": "NATO’s DIANA program has picked six commercial space startups for an in-orbit demonstration mission planned for 2027 and 2028 as an opportunity to demonstrate their technologies. The mission is called Silver [&#8230;]\nThe post NATO DIANA Picks 6 Technologies for In-Orbit Demonstration Mission  appea",
+      "feedName": "Via Satellite"
     },
     {
       "title": "SeaK: Automated Coastal Change Detection for Croatia’s Inspection Services",
@@ -51,13 +79,6 @@
       "feedName": "European Spaceflight"
     },
     {
-      "title": "EUCOM deputy commander: Hybrid attacks require ‘unified response’ from NATO allies",
-      "link": "https://breakingdefense.com/2026/12/eucom-commander-hybrid-attacks-require-unified-response-from-nato-allies/",
-      "pubDate": "Mon, 07 Dec 2026 13:00:00 +0000",
-      "description": "There is obviously “an ongoing [hybrid warfare] campaign that is oriented very deliberately at disrupting the unity of the NATO alliance,&#8221; said Lt. Gen. Curtis Taylor, deputy commander of US European Command.\n",
-      "feedName": "Breaking Defense"
-    },
-    {
       "title": "How Iran Adapts to an Increasingly Hostile Iraq",
       "link": "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/",
       "pubDate": "Mon, 07 Dec 2026 08:30:03 +0000",
@@ -72,32 +93,11 @@
       "feedName": "SpaceWatch Global"
     },
     {
-      "title": "Eisenkot ready to unseat Netanyahu",
-      "link": "https://www.rapporteur.com/news/eisenkot-ready-to-unseat-netanyahu/",
-      "pubDate": "Sun, 06 Dec 2026 21:26:07 +0000",
-      "description": "Eisenkot has appealed to liberal voters while pledging to maintain Israeli control over the occupied West Bank",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "Greece starts seismic surveys into landmark gas project",
-      "link": "https://www.rapporteur.com/news/greece-starts-seismic-surveys-into-landmark-gas-project/",
-      "pubDate": "Sat, 05 Dec 2026 11:44:52 +0000",
-      "description": "Athens seeks to become a regional gas hub as wars in Iran and Ukraine disrupt global energy supplies",
-      "feedName": "Euractiv"
-    },
-    {
       "title": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
       "link": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
       "pubDate": "Sat, 05 Dec 2026 06:00:50 +0000",
       "description": "The European Space Agency (ESA) will ask its member states to approve the redirection of €260 million in existing funding to support a new set of exploration priorities. The funding will be drawn from three existing exploration programmes in which resources have been freed up as a result of decision",
       "feedName": "European Spaceflight"
-    },
-    {
-      "title": "SpaceX Launches MDA Space’s Chorus SAR Mission",
-      "link": "https://www.satellitetoday.com/launch/2026/12/04/spacex-launches-mda-spaces-chorus-sar-mission/",
-      "pubDate": "Fri, 04 Dec 2026 18:17:36 +0000",
-      "description": "SpaceX launched two synthetic aperture radar (SAR) satellites on Friday morning for MDA Space’s Chorus constellation, along with three rideshare payloads.  The pair — one X-band SAR satellite and one [&#8230;]\nThe post SpaceX Launches MDA Space&#8217;s Chorus SAR Mission appeared first on Via Satell",
-      "feedName": "Via Satellite"
     },
     {
       "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
@@ -156,20 +156,6 @@
       "feedName": "EO Mag"
     },
     {
-      "title": "China’s Reported Orbital Weapons Test Raises Concerns Over Space Security",
-      "link": "https://spacewatch.global/2026/12/chinas-reported-orbital-weapons-test-raises-concerns-over-space-security/",
-      "pubDate": "Wed, 02 Dec 2026 07:00:00 +0000",
-      "description": "China has reportedly tested a new space weapon in low-Earth orbit, raising further concerns about the militarization of space and the vulnerability of satellites to attacks in orbit. According to a Reuters report citing four people familiar with the matter, the test took place in late October 2026.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "Meridian Space UK Wins its First ESA Contract",
-      "link": "https://payloadspace.com/meridian-space-uk-wins-its-first-esa-contract/",
-      "pubDate": "Wed, 02 Dec 2026 06:00:00 +0000",
-      "description": "Europe is doing everything it can to build satcom networks without relying on the US—even if it means betting on a recently patriated startup.\nThe post Meridian Space UK Wins its First ESA Contract appeared first on Payload.\n",
-      "feedName": "Payload Space"
-    },
-    {
       "title": "Finding EO Partners in Africa",
       "link": "https://eomag.eu/finding-eo-partners-in-africa/?utm_source=rss&utm_medium=rss&utm_campaign=finding-eo-partners-in-africa",
       "pubDate": "Tue, 01 Dec 2026 10:49:37 +0000",
@@ -217,13 +203,6 @@
       "pubDate": "Tue, 24 Nov 2026 17:46:00 -0500",
       "description": "A person familiar with the matter confirmed the breach, while a second said the disruption was resolved and did not affect classified systems.",
       "feedName": "Defense One"
-    },
-    {
-      "title": "Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Use Mission Solution",
-      "link": "https://spacenews.com/simera-sense-spacemanic-zaitra-and-world-from-space-join-forces-on-an-end-to-end-dual-use-mission-solution/",
-      "pubDate": "Tue, 24 Nov 2026 15:17:50 +0000",
-      "description": "\nBremen, 18 November 2026 – Simera Sense, Spacemanic, Zaitra and World from Space have signed a Memorandum of Understanding in Bremen to cooperate on a complete mission solution built around [&#8230;]\nThe post Simera Sense, Spacemanic, Zaitra and World from Space Join Forces on an End-to-End Dual-Us",
-      "feedName": "SpaceNews"
     },
     {
       "title": "The Ground Beneath the Cloud: Dispersion and Dependency in the Digital Age",
