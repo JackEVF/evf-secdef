@@ -1,6 +1,48 @@
 {
-  "generated": "2026-12-09T20:15:34.042Z",
+  "generated": "2026-12-10T22:10:43.888Z",
   "newsItems": [
+    {
+      "title": "UK selects Anduril for Apache drone wingman project ",
+      "link": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
+      "pubDate": "Thu, 10 Dec 2026 18:44:14 +0000",
+      "description": "The wingmen are expected to be multi-mission capable and take on roles such as reconnaissance, target acquisition and strike, in addition to electronic warfare.\n",
+      "feedName": "Breaking Defense"
+    },
+    {
+      "title": "Ukrainian lawmakers approve record defence spending in 2027",
+      "link": "https://www.rapporteur.com/news/ukrainian-lawmakers-approve-record-defence-spending-in-2027/",
+      "pubDate": "Thu, 10 Dec 2026 15:46:13 +0000",
+      "description": "The figure represents around two thirds of total spending, or a record 43.5% of Ukraine's entire economic output ",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
+      "link": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
+      "pubDate": "Thu, 10 Dec 2026 15:25:45 +0000",
+      "description": "The European Space Agency (ESA) has signed a €173 million European Launcher Challenge contract with ArianeGroup subsidiary MaiaSpace. The award comes more than three months after the agency announced contracts with the company’s three competitors. In a 10 December update to its original 27 August an",
+      "feedName": "European Spaceflight"
+    },
+    {
+      "title": "Italy Awards Thales Alenia Space Contract to Develop Two Very-High-Resolution Satellites",
+      "link": "https://spacewatch.global/2026/12/italy-awards-thales-alenia-space-contract-to-develop-two-very-high-resolution-satellites/",
+      "pubDate": "Thu, 10 Dec 2026 07:00:00 +0000",
+      "description": "The Italian Space Agency has signed a contract with Thales Alenia Space for the development of two satellites under its Very High Resolution Earth observation mission. The program will give Italy a national capability to acquire sub-meter optical imagery of the Earth's surface, expanding its ability",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "A lifeline for Ukraine",
+      "link": "https://www.rapporteur.com/news/rapporteur-am-a-lifeline-for-ukraine/",
+      "pubDate": "Thu, 10 Dec 2026 06:51:01 +0000",
+      "description": "Also, in Thursday's edition: Germans do battle over Frontex reform",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
+      "link": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/",
+      "pubDate": "Thu, 10 Dec 2026 06:00:28 +0000",
+      "description": "The European Space Agency has identified shortcomings in the design of Space Rider’s recovery system as one of three factors likely to have contributed to a failed drop test. The test resulted in the loss of a full-scale model of the reusable spacecraft in October. On 9 December, ESA published a sum",
+      "feedName": "European Spaceflight"
+    },
     {
       "title": "Finding the gaps in space situational awareness",
       "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
@@ -30,25 +72,11 @@
       "feedName": "European Spaceflight"
     },
     {
-      "title": "NATO DIANA Picks 6 Technologies for In-Orbit Demonstration Mission ",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/08/nato-diana-picks-6-technologies-for-in-orbit-demonstration-mission/",
-      "pubDate": "Tue, 08 Dec 2026 22:43:47 +0000",
-      "description": "NATO’s DIANA program has picked six commercial space startups for an in-orbit demonstration mission planned for 2027 and 2028 as an opportunity to demonstrate their technologies. The mission is called Silver [&#8230;]\nThe post NATO DIANA Picks 6 Technologies for In-Orbit Demonstration Mission  appea",
-      "feedName": "Via Satellite"
-    },
-    {
       "title": "SeaK: Automated Coastal Change Detection for Croatia’s Inspection Services",
       "link": "https://eomag.eu/seak-automated-coastal-change-detection-for-croatias-inspection-services/?utm_source=rss&utm_medium=rss&utm_campaign=seak-automated-coastal-change-detection-for-croatias-inspection-services",
       "pubDate": "Tue, 08 Dec 2026 11:03:38 +0000",
       "description": "Croatia’s coast is well protected on paper, detecting the violations is the hard part. SeaK screens the coast from Sentinel-2 and PlanetScope imagery, classifies each change as a transition between cover classes, and hands inspectors a location, a date range and a described intervention. Built by Oi",
       "feedName": "EO Mag"
-    },
-    {
-      "title": "BUDGET BRIEF: Gifts for Italy",
-      "link": "https://www.rapporteur.com/news/budget-brief-gifts-for-italy/",
-      "pubDate": "Tue, 08 Dec 2026 11:00:21 +0000",
-      "description": "New ‘nego box’, Irish digital tax takedown, ETS exclusive and more",
-      "feedName": "Euractiv"
     },
     {
       "title": "#SpaceWatchGL Analysis: War-readiness by 2029? Germany’s offensive space ambitions and the European architecture question",
@@ -63,13 +91,6 @@
       "pubDate": "Tue, 08 Dec 2026 07:00:00 +0000",
       "description": "ESA-supported OrbFIX, a satellite navigation receiver developed by Romanian space technology company InSpace Engineering, has demonstrated the use of Europe's Galileo High Accuracy Service (HAS) for precise positioning in low Earth orbit. ",
       "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "EXCLUSIVE: Irish health minister to miss EU meeting",
-      "link": "https://www.rapporteur.com/news/irish-health-minister-to-miss-eu-meeting-as-no-confidence-vote-looms/",
-      "pubDate": "Mon, 07 Dec 2026 16:43:09 +0000",
-      "description": "Lithuania's health minister will deputise instead at the EPSCO health Council set to take place on Tuesday",
-      "feedName": "Euractiv"
     },
     {
       "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
@@ -114,13 +135,6 @@
       "feedName": "SpaceWatch Global"
     },
     {
-      "title": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
-      "link": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/",
-      "pubDate": "Fri, 04 Dec 2026 08:00:00 +0000",
-      "description": "The first petrol stations started popping up a decade or two after the invention of petrol-powered cars. For satellites, this milestone is taking a lot longer. But fear not—ESA working to fix that.\nThe post Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots appeared first o",
-      "feedName": "Payload Space"
-    },
-    {
       "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
       "link": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
       "pubDate": "Thu, 03 Dec 2026 14:01:21 +0000",
@@ -140,13 +154,6 @@
       "pubDate": "Thu, 03 Dec 2026 11:16:46 +0000",
       "description": "The European Earth Observation Industry Survey 2026 is out: the sector passes €3 billion in revenue The 11th edition of the European Earth Observation Industry Survey, developed with the support of the European Space Agency (ESA), shows a sector that has just crossed a symbolic line. For the first t",
       "feedName": "EO Mag"
-    },
-    {
-      "title": "Meridian Space Secures First ESA Contract to Advance Europe’s 5G Satellite Connectivity",
-      "link": "https://spacewatch.global/2026/12/meridian-space-secures-first-esa-contract-to-advance-europes-5g-satellite-connectivity/",
-      "pubDate": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "description": "Meridian Space has secured its first contract with the European Space Agency  to develop the ground infrastructure for a satellite communications system integrating low Earth orbit satellites with terrestrial 5G networks.",
-      "feedName": "SpaceWatch Global"
     },
     {
       "title": "A Decision-Driven Agentic AI Framework for Earth Observation: A Flood Response Demonstrator",
@@ -198,13 +205,6 @@
       "feedName": "SpaceNews"
     },
     {
-      "title": "CIA, ODNI unclassified intelligence system hacked",
-      "link": "https://www.defenseone.com/threats/2026/11/cia-odni-unclassified-intelligence-system-hacked/417445/",
-      "pubDate": "Tue, 24 Nov 2026 17:46:00 -0500",
-      "description": "A person familiar with the matter confirmed the breach, while a second said the disruption was resolved and did not affect classified systems.",
-      "feedName": "Defense One"
-    },
-    {
       "title": "The Ground Beneath the Cloud: Dispersion and Dependency in the Digital Age",
       "link": "https://warontherocks.com/the-ground-beneath-the-cloud-dispersion-and-dependency-in-the-digital-age/",
       "pubDate": "Thu, 19 Nov 2026 08:30:45 +0000",
@@ -230,13 +230,6 @@
       "link": "https://warontherocks.com/jihadisms-global-struggle-and-where-its-gaining/",
       "pubDate": "Wed, 28 Oct 2026 19:45:24 +0000",
       "description": "In 2018, Barak Mendelsohn wrote,&#160;&#8220;Bound to Fail: Transnational Jihadism and the Aggregation Problem,&#8221;&#160;where he argued that transnational jihadist groups like al-Qaeda and the Islamic State would continue failing to turn local victories into a lasting caliphate, allowing counter",
-      "feedName": "War on the Rocks"
-    },
-    {
-      "title": "Ground Robots Are Arriving on the Front Lines",
-      "link": "https://warontherocks.com/cogs-of-war/ground-robots-are-arriving-on-the-front-lines/",
-      "pubDate": "Mon, 12 Oct 2026 08:00:11 +0000",
-      "description": "For years, ground autonomy lagged well behind its counterparts in the air. That gap is starting to close. Jonathan is joined by Ryan Hartman (Ondas Sentinel) and Scott Philips (Forterra) to examine what it takes to field autonomous ground vehicles in combat. The conversation ranges across what Ukrai",
       "feedName": "War on the Rocks"
     }
   ],
