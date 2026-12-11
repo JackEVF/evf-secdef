@@ -1,6 +1,76 @@
 {
-  "generated": "2026-12-10T22:10:43.888Z",
+  "generated": "2026-12-11T23:02:04.777Z",
   "newsItems": [
+    {
+      "title": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
+      "link": "https://satnews.com/2026/12/11/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
+      "pubDate": "Fri, 11 Dec 2026 17:56:45 +0000",
+      "description": "The European Commission is procuring 22 Ariane 6 launches from Arianespace to deploy the multi-orbit IRIS² secure satellite communications constellation, according to SpaceNews. Speaking on Thursday, Dec. 10, a European [&#8230;]",
+      "feedName": "Satnews"
+    },
+    {
+      "title": "Planet Labs Secures €450 Million Multi-Year European Defense and Intelligence Contract Expansion",
+      "link": "https://satnews.com/2026/12/11/planet-labs-secures-e450-million-multi-year-european-defense-and-intelligence-contract-expansion/",
+      "pubDate": "Fri, 11 Dec 2026 17:48:23 +0000",
+      "description": "Planet Labs has signed a €450 million ($484 million) multi-year contract expansion with an undisclosed European defense and intelligence customer to supply satellite capacity, Earth observation data, and geospatial analytics. [&#8230;]",
+      "feedName": "Satnews"
+    },
+    {
+      "title": "Planet Wins Huge European Defense Deal",
+      "link": "https://www.satellitetoday.com/government-military/2026/12/11/planet-wins-huge-european-defense-deal/",
+      "pubDate": "Fri, 11 Dec 2026 16:35:44 +0000",
+      "description": "Planet Labs (Planet) has won a huge multi-year European defense deal worth 450 million euros ($487.6 million). It is a contract expansion deal with a European defense and intelligence customer [&#8230;]\nThe post Planet Wins Huge European Defense Deal appeared first on Via Satellite.\n",
+      "feedName": "Via Satellite"
+    },
+    {
+      "title": "Japan will boost defence spending to 3% of GDP in five years: Takaichi",
+      "link": "https://www.rapporteur.com/news/japan-will-boost-defence-spending-to-3-of-gdp-in-five-years-takaichi/",
+      "pubDate": "Fri, 11 Dec 2026 14:14:43 +0000",
+      "description": "The United States has pressed Japan and other allies to up their defence spending to five percent of GDP ",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "Greek PM under pressure as wiretapping scandal takes new turn",
+      "link": "https://www.rapporteur.com/news/greek-pm-under-pressure-as-wiretapping-scandal-takes-new-turn/",
+      "pubDate": "Fri, 11 Dec 2026 11:10:54 +0000",
+      "description": "Israeli businessman admits his company sold illegal software to Greek secret services ",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "Von der Leyen urges EU ‘reset’ with new Israeli government",
+      "link": "https://www.rapporteur.com/news/von-der-leyen-urges-eu-reset-with-new-israeli-government/",
+      "pubDate": "Fri, 11 Dec 2026 09:00:05 +0000",
+      "description": "Gadi Eisenkot's minority coalition wants to improve Israel's battered international standing ",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "Planet Expands European Defense Business With €450 Million Satellite Capacity Agreement",
+      "link": "https://spacewatch.global/2026/12/planet-expands-european-defense-business-with-e450-million-satellite-capacity-agreement/",
+      "pubDate": "Fri, 11 Dec 2026 07:00:00 +0000",
+      "description": "Planet has signed a €450 million multi-year contract expansion with an unnamed European defense and intelligence customer for dedicated satellite capacity, data and analytics. Signed in November and announced on December 10, 2026, the agreement will support wider European peace and security.",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "Germany Begins Responsive Launch Demonstration to Strengthen Space Defense",
+      "link": "https://spacewatch.global/2026/12/germany-begins-responsive-launch-demonstration-to-strengthen-space-defense/",
+      "pubDate": "Fri, 11 Dec 2026 07:00:00 +0000",
+      "description": "Germany has awarded contracts to Berlin Space Technologies and Reflex Aerospace for the development of four satellites under its Responsive Launch Demonstration, an initiative designed to strengthen the country's ability to protect its orbital infrastructure and rapidly replace spacecraft that becom",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "LEAP Partners with Seagate Space to Launch Bighorn from Mobile Offshore Platforms",
+      "link": "https://spacewatch.global/2026/12/leap-partners-with-seagate-space-to-launch-bighorn-from-mobile-offshore-platforms/",
+      "pubDate": "Fri, 11 Dec 2026 07:00:00 +0000",
+      "description": "LEAP has signed a memorandum of understanding with Seagate Space to support the use of its Bighorn launch vehicle from mobile offshore platforms for hypersonic testing and point-to-point transportation missions. ",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "NATO DIANA Backs Dozens of Space Startups",
+      "link": "https://payloadspace.com/nato-diana-backs-dozens-of-space-startups/",
+      "pubDate": "Fri, 11 Dec 2026 07:00:00 +0000",
+      "description": "NATO looks to be preparing for a fight—don’t tell Putin.\nThe post NATO DIANA Backs Dozens of Space Startups appeared first on Payload.\n",
+      "feedName": "Payload Space"
+    },
     {
       "title": "UK selects Anduril for Apache drone wingman project ",
       "link": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
@@ -49,13 +119,6 @@
       "pubDate": "Wed, 09 Dec 2026 18:01:26 +0000",
       "description": "\nIn this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and [&#8230;]\nThe post Finding the gaps in space situational awareness appeared first on SpaceNews.\n",
       "feedName": "SpaceNews"
-    },
-    {
-      "title": "Parliament’s pro-EU groups agree to push for European Defence Semester",
-      "link": "https://www.rapporteur.com/news/parliaments-pro-eu-groups-agree-to-push-for-european-defence-semester/",
-      "pubDate": "Wed, 09 Dec 2026 15:02:59 +0000",
-      "description": "Modelled on the European Semester, it will monitor national defence spending",
-      "feedName": "Euractiv"
     },
     {
       "title": "Rethinking European Collective Defense, Without Relying as Much on America",
@@ -128,13 +191,6 @@
       "feedName": "European Spaceflight"
     },
     {
-      "title": "#SpaceWatchGL Analysis: The €260 Million Decision Facing Europe in Rome",
-      "link": "https://spacewatch.global/2026/12/spacewatchgl-analysis-the-e260-million-decision-facing-europe-in-rome/",
-      "pubDate": "Fri, 04 Dec 2026 10:00:00 +0000",
-      "description": "ESA wants ministers in Rome to redirect €260 million, stranded by US decisions on Gateway and Mars Sample Return, into a European crew vehicle, lunar robotics and the ESM. Torsten Kriening argues that astronauts could be the pathfinder for Kourou's long-needed second Ariane 6 launch pad, and lists t",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
       "link": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
       "pubDate": "Thu, 03 Dec 2026 14:01:21 +0000",
@@ -196,13 +252,6 @@
       "pubDate": "Mon, 30 Nov 2026 15:43:49 +0000",
       "description": "Offshore wind farm wake effects reduce wind speeds and energy production, creating financial risks for developers and operators. Understanding these effects is essential for improving energy yield assessments and supporting informed investment decisions. Through the EO4WIND project, TechWorks Marine",
       "feedName": "EO Mag"
-    },
-    {
-      "title": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-      "link": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/",
-      "pubDate": "Fri, 27 Nov 2026 15:35:22 +0000",
-      "description": "\nParis, France &#124; November 2026 — Novaspace’s Space Defense &#38; Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting [&#8230;]\nThe post Governments Invest $71.8B in Space Defense as Militarizatio",
-      "feedName": "SpaceNews"
     },
     {
       "title": "The Ground Beneath the Cloud: Dispersion and Dependency in the Digital Age",
