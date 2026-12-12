@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-11T23:02:04.777Z",
+  "generated": "2026-12-12T21:48:32.099Z",
   "newsItems": [
+    {
+      "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
+      "link": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
+      "pubDate": "Sat, 12 Dec 2026 06:00:24 +0000",
+      "description": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of Space Transportation Géraldine Naja explained that ArianeGroup and SSC Space would make a go/no-go decision before the end of November,",
+      "feedName": "European Spaceflight"
+    },
     {
       "title": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
       "link": "https://satnews.com/2026/12/11/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
@@ -188,13 +195,6 @@
       "link": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
       "pubDate": "Fri, 04 Dec 2026 15:04:15 +0000",
       "description": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framewo",
-      "feedName": "European Spaceflight"
-    },
-    {
-      "title": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
-      "link": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/",
-      "pubDate": "Thu, 03 Dec 2026 14:01:21 +0000",
-      "description": "The development of a European crew transportation capability could require the construction of a second Ariane 6 launch pad if the rocket is selected in 2031 to carry the continent’s astronauts into orbit. The European Space Agency (ESA) has provisionally estimated that developing the capability cou",
       "feedName": "European Spaceflight"
     },
     {
