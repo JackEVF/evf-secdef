@@ -1,12 +1,82 @@
 {
-  "generated": "2026-12-13T21:05:38.890Z",
+  "generated": "2026-12-15T01:00:05.305Z",
   "newsItems": [
     {
-      "title": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
-      "link": "https://www.politico.eu/article/von-der-leyen-europe-ready-to-reset-with-israels-new-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-      "pubDate": "Sun, 13 Dec 2026 17:46:47 +0000",
-      "description": "The Commission president said the plans announced by Israel's new government \"will contribute both to lasting peace and stability for the entire region.\"",
-      "feedName": "Politico Europe"
+      "title": "Telespazio Renews WTA Tier 4 Certification for Lario Space Centre",
+      "link": "https://satnews.com/2026/12/14/telespazio-renews-wta-tier-4-certification-for-lario-space-centre/",
+      "pubDate": "Tue, 15 Dec 2026 00:30:06 +0000",
+      "description": "Telespazio has achieved Tier 4 recertification from the World Teleport Association (WTA) for its Lario Space Centre in northern Italy, according to an announcement released on Dec. 14, 2026. The [&#8230;]",
+      "feedName": "Satnews"
+    },
+    {
+      "title": "French MEP Rima Hassan sanctioned over Israeli flag incident",
+      "link": "https://www.rapporteur.com/news/french-mep-rima-hassan-sanctioned-over-israeli-flag-incident/",
+      "pubDate": "Mon, 14 Dec 2026 18:11:01 +0000",
+      "description": "Hassan is barred from representing Parliament for two months and loses 15 days of her daily allowance",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "Iceye Tactical Access Upgrade Brings Faster Satellite Imagery to Customers",
+      "link": "https://www.satellitetoday.com/imagery-and-sensing/2026/12/14/iceye-tactical-access-upgrade-brings-faster-satellite-imagery-to-customers/",
+      "pubDate": "Mon, 14 Dec 2026 16:32:32 +0000",
+      "description": "Iceye is upgrading its Tactical Access product which will gives its customers faster access to satellite imagery. Iceye’s customers can now task, collect, and downlink Iceye’s Synthetic Aperture Radar (SAR) [&#8230;]\nThe post Iceye Tactical Access Upgrade Brings Faster Satellite Imagery to Customers",
+      "feedName": "Via Satellite"
+    },
+    {
+      "title": "Kubilius outlines ‘ambitious’ 2027 EU defence and space agenda",
+      "link": "https://www.rapporteur.com/news/kubilius-outlines-ambitious-2027-eu-defence-and-space-agenda/",
+      "pubDate": "Mon, 14 Dec 2026 12:28:33 +0000",
+      "description": "The EU defence chief is also set to unveil a strategy to counter hybrid attacks next year",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "UN Lunar Conference – Alexander Gerst on the First Handshake on the Moon",
+      "link": "https://spacewatch.global/2026/12/un-lunar-conference-alexander-gerst-on-the-first-handshake-on-the-moon/",
+      "pubDate": "Mon, 14 Dec 2026 12:00:00 +0000",
+      "description": "From the UNOOSA Lunar Conference at the United Nations in Vienna, ESA astronaut Alexander Gerst joins Judith Delany to discuss the first handshake on the Moon, why interoperability standards matter now, his reframing of the overview effect as a brutal fact, and why Europe's choices are late but not ",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "EU foreign ministers vow to maintain pressure on Israel",
+      "link": "https://www.rapporteur.com/news/eu-foreign-ministers-vow-to-maintain-pressure-on-israel/",
+      "pubDate": "Mon, 14 Dec 2026 10:11:26 +0000",
+      "description": "Kaja Kallas will meet Yair Lapid, the new foreign minister, on Tuesday ",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "EU-Israel relations take off",
+      "link": "https://www.rapporteur.com/news/rapporteur-am-eu-israel-relations-take-off/",
+      "pubDate": "Mon, 14 Dec 2026 06:34:47 +0000",
+      "description": "Also, in Monday's edition: Denmark takes on Russian tourists",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
+      "link": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
+      "pubDate": "Mon, 14 Dec 2026 06:00:26 +0000",
+      "description": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite communications constellation. Speaking during a 10 December webinar, European Commission IRIS2 Critical Interfaces Manager Helmut Spi",
+      "feedName": "European Spaceflight"
+    },
+    {
+      "title": "Israeli-Palestinian peace NGOs caught up in EU sanctions",
+      "link": "https://www.rapporteur.com/news/israeli-palestinian-peace-ngos-caught-up-in-eu-sanctions/",
+      "pubDate": "Mon, 14 Dec 2026 03:00:31 +0000",
+      "description": "Six groups are calling on Ursula von der Leyen to reinstate their funding",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
+      "link": "https://satnews.com/2026/12/13/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
+      "pubDate": "Sun, 13 Dec 2026 22:00:00 +0000",
+      "description": "The European Commission is procuring 22 Ariane 6 launches from Arianespace to deploy the multi-orbit IRIS² secure satellite communications constellation, according to SpaceNews. Speaking on Thursday, Dec. 10, a European [&#8230;]",
+      "feedName": "Satnews"
+    },
+    {
+      "title": "Planet Labs Secures €450 Million Multi-Year European Defense and Intelligence Contract Expansion",
+      "link": "https://satnews.com/2026/12/13/planet-labs-secures-e450-million-multi-year-european-defense-and-intelligence-contract-expansion/",
+      "pubDate": "Sun, 13 Dec 2026 22:00:00 +0000",
+      "description": "Planet Labs has signed a €450 million ($484 million) multi-year contract expansion with an undisclosed European defense and intelligence customer to supply satellite capacity, Earth observation data, and geospatial analytics. [&#8230;]",
+      "feedName": "Satnews"
     },
     {
       "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
@@ -14,20 +84,6 @@
       "pubDate": "Sat, 12 Dec 2026 06:00:24 +0000",
       "description": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of Space Transportation Géraldine Naja explained that ArianeGroup and SSC Space would make a go/no-go decision before the end of November,",
       "feedName": "European Spaceflight"
-    },
-    {
-      "title": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
-      "link": "https://satnews.com/2026/12/11/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
-      "pubDate": "Fri, 11 Dec 2026 17:56:45 +0000",
-      "description": "The European Commission is procuring 22 Ariane 6 launches from Arianespace to deploy the multi-orbit IRIS² secure satellite communications constellation, according to SpaceNews. Speaking on Thursday, Dec. 10, a European [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
-      "title": "Planet Labs Secures €450 Million Multi-Year European Defense and Intelligence Contract Expansion",
-      "link": "https://satnews.com/2026/12/11/planet-labs-secures-e450-million-multi-year-european-defense-and-intelligence-contract-expansion/",
-      "pubDate": "Fri, 11 Dec 2026 17:48:23 +0000",
-      "description": "Planet Labs has signed a €450 million ($484 million) multi-year contract expansion with an undisclosed European defense and intelligence customer to supply satellite capacity, Earth observation data, and geospatial analytics. [&#8230;]",
-      "feedName": "Satnews"
     },
     {
       "title": "Planet Wins Huge European Defense Deal",
@@ -86,20 +142,6 @@
       "feedName": "Payload Space"
     },
     {
-      "title": "UK selects Anduril for Apache drone wingman project ",
-      "link": "https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/",
-      "pubDate": "Thu, 10 Dec 2026 18:44:14 +0000",
-      "description": "The wingmen are expected to be multi-mission capable and take on roles such as reconnaissance, target acquisition and strike, in addition to electronic warfare.\n",
-      "feedName": "Breaking Defense"
-    },
-    {
-      "title": "Ukrainian lawmakers approve record defence spending in 2027",
-      "link": "https://www.rapporteur.com/news/ukrainian-lawmakers-approve-record-defence-spending-in-2027/",
-      "pubDate": "Thu, 10 Dec 2026 15:46:13 +0000",
-      "description": "The figure represents around two thirds of total spending, or a record 43.5% of Ukraine's entire economic output ",
-      "feedName": "Euractiv"
-    },
-    {
       "title": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
       "link": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/",
       "pubDate": "Thu, 10 Dec 2026 15:25:45 +0000",
@@ -112,13 +154,6 @@
       "pubDate": "Thu, 10 Dec 2026 07:00:00 +0000",
       "description": "The Italian Space Agency has signed a contract with Thales Alenia Space for the development of two satellites under its Very High Resolution Earth observation mission. The program will give Italy a national capability to acquire sub-meter optical imagery of the Earth's surface, expanding its ability",
       "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "A lifeline for Ukraine",
-      "link": "https://www.rapporteur.com/news/rapporteur-am-a-lifeline-for-ukraine/",
-      "pubDate": "Thu, 10 Dec 2026 06:51:01 +0000",
-      "description": "Also, in Thursday's edition: Germans do battle over Frontex reform",
-      "feedName": "Euractiv"
     },
     {
       "title": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
@@ -163,13 +198,6 @@
       "feedName": "SpaceWatch Global"
     },
     {
-      "title": "ESA-Supported OrbFIX Demonstrates Galileo High Accuracy Service in Orbit",
-      "link": "https://spacewatch.global/2026/12/esa-supported-orbfix-demonstrates-galileo-high-accuracy-service-in-orbit/",
-      "pubDate": "Tue, 08 Dec 2026 07:00:00 +0000",
-      "description": "ESA-supported OrbFIX, a satellite navigation receiver developed by Romanian space technology company InSpace Engineering, has demonstrated the use of Europe's Galileo High Accuracy Service (HAS) for precise positioning in low Earth orbit. ",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
       "link": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
       "pubDate": "Mon, 07 Dec 2026 14:52:28 +0000",
@@ -182,27 +210,6 @@
       "pubDate": "Mon, 07 Dec 2026 08:30:03 +0000",
       "description": "Iran&#8217;s influence in Iraq is showing signs of diminishment, but so far Tehran still holds the strategic upper hand, carefully managing the boundary between confrontation and negative peace between Baghdad and Iran&#8217;s powerful Shiite militia allies. Since the U.S.-Israeli war against Iran s",
       "feedName": "War on the Rocks"
-    },
-    {
-      "title": "ICEYE Expands SAR Constellations With Three New Satellites, Including One for MDA CHORUS",
-      "link": "https://spacewatch.global/2026/12/iceye-expands-sar-constellations-with-three-new-satellites-including-one-for-mda-chorus/",
-      "pubDate": "Mon, 07 Dec 2026 07:00:00 +0000",
-      "description": "ICEYE has successfully launched three new synthetic aperture radar satellites, expanding its satellite fleet for Earth observation and intelligence services. One of the satellites was supplied to MDA Space for integration into its MDA CHORUS Earth observation constellation, while the other two will ",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
-      "link": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
-      "pubDate": "Sat, 05 Dec 2026 06:00:50 +0000",
-      "description": "The European Space Agency (ESA) will ask its member states to approve the redirection of €260 million in existing funding to support a new set of exploration priorities. The funding will be drawn from three existing exploration programmes in which resources have been freed up as a result of decision",
-      "feedName": "European Spaceflight"
-    },
-    {
-      "title": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
-      "link": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/",
-      "pubDate": "Fri, 04 Dec 2026 15:04:15 +0000",
-      "description": "Spain’s Ministry of Defence has awarded a €2.48 million contract to Hisdesat, a Spanish satellite operator in which the ministry indirectly holds a 29.9% stake through the state-owned engineering company ISDEFE. Announced on 3 December, the contract is the first awarded under a €7.44 million framewo",
-      "feedName": "European Spaceflight"
     },
     {
       "title": "EXPANDEO 2027: Image Contest",
