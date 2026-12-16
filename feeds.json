@@ -1,6 +1,76 @@
 {
-  "generated": "2026-12-15T01:00:05.305Z",
+  "generated": "2026-12-16T02:02:39.029Z",
   "newsItems": [
+    {
+      "title": "arcsec Joins GMV-Led ARGUS Space-Domain and Spectrum-Awareness Mission Under IRIS²",
+      "link": "https://satnews.com/2026/12/15/arcsec-joins-gmv-led-argus-space-domain-and-spectrum-awareness-mission-under-iris%c2%b2/",
+      "pubDate": "Tue, 15 Dec 2026 18:41:54 +0000",
+      "description": "Belgian spacecraft technology developer arcsec has joined the GMV-led ARGUS mission as an optical sensor partner, contributing star-tracker-derived detection instruments to a European small-satellite constellation designed to monitor orbital objects [&#8230;]",
+      "feedName": "Satnews"
+    },
+    {
+      "title": "EU could withdraw sanctions on Israeli start-ups",
+      "link": "https://www.rapporteur.com/news/eu-could-withdraw-sanctions-on-israeli-start-ups/",
+      "pubDate": "Tue, 15 Dec 2026 17:59:52 +0000",
+      "description": "A proposal to exclude Israeli start-ups from the EU's research programme was never agreed",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "Belgrade banks on Brussels",
+      "link": "https://www.rapporteur.com/news/belgrade-banks-on-brussels/",
+      "pubDate": "Tue, 15 Dec 2026 17:00:46 +0000",
+      "description": "Also, in tonight’s edition: Rama Drama, AI employer surveillance, Kallas in Israel and combustion engine latest",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "Vantor Wins New NGA Contract for Global 3D Terrain Coverage",
+      "link": "https://www.satellitetoday.com/earth-observation/2026/12/15/vantor-wins-new-nga-contract-for-global-3d-terrain-coverage/",
+      "pubDate": "Tue, 15 Dec 2026 14:54:33 +0000",
+      "description": "Vantor has won a new U.S. Government contract from the National Geospatial-Intelligence Agency (NGA) that will aim to give the NGA high-resolution 3D terrain coverage of priority locations across multiple [&#8230;]\nThe post Vantor Wins New NGA Contract for Global 3D Terrain Coverage appeared first o",
+      "feedName": "Via Satellite"
+    },
+    {
+      "title": "Kallas welcomes shift from Israel’s ‘extremist policies’ but denounces West Bank violence",
+      "link": "https://www.politico.eu/article/kaja-kallas-welcomes-israel-shift-denounces-west-bank-violence/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+      "pubDate": "Tue, 15 Dec 2026 14:00:37 +0000",
+      "description": "The EU's top diplomat is the first senior foreign official to visit Israel since Gadi Eisenkot's government took office.",
+      "feedName": "Politico Europe"
+    },
+    {
+      "title": "Kallas, Lapid mend broken EU-Israel relationship",
+      "link": "https://www.rapporteur.com/news/kallas-lapid-mend-broken-eu-israel-relationship/",
+      "pubDate": "Tue, 15 Dec 2026 13:17:46 +0000",
+      "description": " Kallas' 'apartheid' charge was addressed at warm meeting ",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "TTTECH Explores Technologies for an Interconnected Satellite Internet",
+      "link": "https://spacewatch.global/2026/12/tttech-explores-technologies-for-an-interconnected-satellite-internet/",
+      "pubDate": "Tue, 15 Dec 2026 07:00:00 +0000",
+      "description": "The growing number of satellite constellations has created demand for networking architectures that enable spacecraft and independently operated satellite networks to exchange data more directly. TTTECH is addressing some of the technical requirements through its participation in ESA's STARS study, ",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "EUSI and Airbus Secure €28 Million Deal to Strengthen EMSA’s Satellite-Based Maritime Surveillance",
+      "link": "https://spacewatch.global/2026/12/eusi-and-airbus-secure-e28-million-deal-to-strengthen-emsas-satellite-based-maritime-surveillance/",
+      "pubDate": "Tue, 15 Dec 2026 07:00:00 +0000",
+      "description": "European Space Imaging and Airbus Defence and Space have secured a €28 million framework contract from the European Maritime Safety Agency to provide very-high-resolution (VHR) optical satellite imagery and value-added services for maritime surveillance. ",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "Montenegro is the new Luxembourg",
+      "link": "https://www.rapporteur.com/news/rapporteur-am-montenegro-is-the-new-luxembourg/",
+      "pubDate": "Tue, 15 Dec 2026 06:32:47 +0000",
+      "description": "Also, in Tuesday's edition: Kallas in Israel",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "Europe must aim higher than a reset with Israel",
+      "link": "https://www.rapporteur.com/opinion/europe-must-aim-higher-than-a-reset-with-israel/",
+      "pubDate": "Tue, 15 Dec 2026 03:00:46 +0000",
+      "description": "As Kaja Kallas travels to Israel, Europe has a rare opportunity to reshape the dynamics of the Israeli-Palestinian conflict",
+      "feedName": "Euractiv"
+    },
     {
       "title": "Telespazio Renews WTA Tier 4 Certification for Lario Space Centre",
       "link": "https://satnews.com/2026/12/14/telespazio-renews-wta-tier-4-certification-for-lario-space-centre/",
@@ -65,20 +135,6 @@
       "feedName": "Euractiv"
     },
     {
-      "title": "European Commission Secures 22 Ariane 6 Launches for IRIS² Constellation Deployment",
-      "link": "https://satnews.com/2026/12/13/european-commission-secures-22-ariane-6-launches-for-iris%c2%b2-constellation-deployment/",
-      "pubDate": "Sun, 13 Dec 2026 22:00:00 +0000",
-      "description": "The European Commission is procuring 22 Ariane 6 launches from Arianespace to deploy the multi-orbit IRIS² secure satellite communications constellation, according to SpaceNews. Speaking on Thursday, Dec. 10, a European [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
-      "title": "Planet Labs Secures €450 Million Multi-Year European Defense and Intelligence Contract Expansion",
-      "link": "https://satnews.com/2026/12/13/planet-labs-secures-e450-million-multi-year-european-defense-and-intelligence-contract-expansion/",
-      "pubDate": "Sun, 13 Dec 2026 22:00:00 +0000",
-      "description": "Planet Labs has signed a €450 million ($484 million) multi-year contract expansion with an undisclosed European defense and intelligence customer to supply satellite capacity, Earth observation data, and geospatial analytics. [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
       "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
       "link": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
       "pubDate": "Sat, 12 Dec 2026 06:00:24 +0000",
@@ -91,27 +147,6 @@
       "pubDate": "Fri, 11 Dec 2026 16:35:44 +0000",
       "description": "Planet Labs (Planet) has won a huge multi-year European defense deal worth 450 million euros ($487.6 million). It is a contract expansion deal with a European defense and intelligence customer [&#8230;]\nThe post Planet Wins Huge European Defense Deal appeared first on Via Satellite.\n",
       "feedName": "Via Satellite"
-    },
-    {
-      "title": "Japan will boost defence spending to 3% of GDP in five years: Takaichi",
-      "link": "https://www.rapporteur.com/news/japan-will-boost-defence-spending-to-3-of-gdp-in-five-years-takaichi/",
-      "pubDate": "Fri, 11 Dec 2026 14:14:43 +0000",
-      "description": "The United States has pressed Japan and other allies to up their defence spending to five percent of GDP ",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "Greek PM under pressure as wiretapping scandal takes new turn",
-      "link": "https://www.rapporteur.com/news/greek-pm-under-pressure-as-wiretapping-scandal-takes-new-turn/",
-      "pubDate": "Fri, 11 Dec 2026 11:10:54 +0000",
-      "description": "Israeli businessman admits his company sold illegal software to Greek secret services ",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "Von der Leyen urges EU ‘reset’ with new Israeli government",
-      "link": "https://www.rapporteur.com/news/von-der-leyen-urges-eu-reset-with-new-israeli-government/",
-      "pubDate": "Fri, 11 Dec 2026 09:00:05 +0000",
-      "description": "Gadi Eisenkot's minority coalition wants to improve Israel's battered international standing ",
-      "feedName": "Euractiv"
     },
     {
       "title": "Planet Expands European Defense Business With €450 Million Satellite Capacity Agreement",
@@ -189,20 +224,6 @@
       "pubDate": "Tue, 08 Dec 2026 11:03:38 +0000",
       "description": "Croatia’s coast is well protected on paper, detecting the violations is the hard part. SeaK screens the coast from Sentinel-2 and PlanetScope imagery, classifies each change as a transition between cover classes, and hands inspectors a location, a date range and a described intervention. Built by Oi",
       "feedName": "EO Mag"
-    },
-    {
-      "title": "#SpaceWatchGL Analysis: War-readiness by 2029? Germany’s offensive space ambitions and the European architecture question",
-      "link": "https://spacewatch.global/2026/12/spacewatch-analysis-war-readiness-by-2029-germanys-offensive-space-ambitions-and-the-european-architecture-question/",
-      "pubDate": "Tue, 08 Dec 2026 09:00:00 +0000",
-      "description": " Written by K.-P. Ludwig.  Germany’s reported €6.7 billion military space procurement package could mark a turning point in European space security. As Germany considers offensive counter-space capabilities, questions emerge over strategic coordination, industrial fragmentation and the potential for",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "ESA Astronaut Sophie Adenot Awarded French Gold Medal for National Defence",
-      "link": "https://europeanspaceflight.com/esa-astronaut-sophie-adenot-awarded-french-gold-medal-for-national-defence/",
-      "pubDate": "Mon, 07 Dec 2026 14:52:28 +0000",
-      "description": "French Minister of the Armed Forces Catherine Vautrin has awarded European Space Agency (ESA) astronaut Sophie Adenot the Gold Medal for National Defence in recognition of her record-breaking Epsilon mission aboard the International Space Station (ISS). In a 7 December social media post, Vautrin ann",
-      "feedName": "European Spaceflight"
     },
     {
       "title": "How Iran Adapts to an Increasingly Hostile Iraq",
