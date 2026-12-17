@@ -1,6 +1,83 @@
 {
-  "generated": "2026-12-16T16:52:32.514Z",
+  "generated": "2026-12-17T12:38:56.970Z",
   "newsItems": [
+    {
+      "title": "ESA IMM 2026 Rome – Dorothee Bär: “Can We Afford Not To?”",
+      "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-dorothee-bar-can-we-afford-not-to/",
+      "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "description": "From the ESA Intermediate Ministerial Meeting in Rome, Germany's Minister for Research, Technology and Space Dorothee Bär joins Torsten Kriening to defend geo-return, champion Germany's startup ecosystem, call for a Heavy Launcher Challenge, and argue that the real question is whether Europe can aff",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "ESA IMM 2026 Rome – Josef Aschbacher: “Today Is the Kickoff of an Apollo Moment”",
+      "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-josef-aschbacher-today-is-the-kickoff-of-an-apollo-moment/",
+      "pubDate": "Thu, 17 Dec 2026 10:00:00 +0000",
+      "description": "From the ESA Intermediate Ministerial Meeting in Rome, Director General Dr. Josef Aschbacher joins Torsten Kriening to make the case for a European human spaceflight capability - why the meeting was brought forward by a year, why €10 billion invested in Europe beats €5 billion spent abroad, and why ",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "ESA IMM 2026 Rome – Marco Sieber: “A Strong Partner, Not a Customer”",
+      "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-marco-sieber-a-strong-partner-not-a-customer/",
+      "pubDate": "Thu, 17 Dec 2026 09:30:00 +0000",
+      "description": "From the ESA Intermediate Ministerial Meeting in Rome, career astronaut Marco Sieber joins Torsten Kriening on what European human launch capability would mean - being a strong partner rather than a customer, inspiring a generation that need not leave Europe, and why many people still don't know ESA",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
+      "link": "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/",
+      "pubDate": "Thu, 17 Dec 2026 09:00:12 +0000",
+      "description": "In the span of six days in November, technology failures disrupted systems at Microsoft, JPMorgan Chase, Apple, and even the National Security Agency&#8217;s classified internal communication network. The disruptions raised fears of a coordinated cyberattack, but officials have found no evidence lin",
+      "feedName": "War on the Rocks"
+    },
+    {
+      "title": "ICEYE-Led Consortium Demonstrates Space-Based ISR Capability for Finland’s F-35 Program",
+      "link": "https://spacewatch.global/2026/12/iceye-led-consortium-demonstrates-space-based-isr-capability-for-finlands-f-35-program/",
+      "pubDate": "Thu, 17 Dec 2026 07:00:00 +0000",
+      "description": "An ICEYE-led consortium has completed its contribution to the industrial participation component of Finland's procurement of 64 F-35A fighter jets from Lockheed Martin. The consortium's project focused on demonstrating a space-based ISR capability that combines radar satellite imagery with AI-enable",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "European Defence Fund Allocates €50 Million to Responsive Space in 2027 Work Program",
+      "link": "https://spacewatch.global/2026/12/european-defence-fund-allocates-e50-million-to-responsive-space-in-2027-work-program/",
+      "pubDate": "Thu, 17 Dec 2026 07:00:00 +0000",
+      "description": "The European Commission has allocated €50 million to space research and development under the European Defence Fund (EDF) Work Programme 2027, which also incorporates space-related capabilities into several broader defense technology projects. ",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "The estimated cost of the Sentinel ICBM program has doubled",
+      "link": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
+      "pubDate": "Wed, 16 Dec 2026 21:47:23 -0500",
+      "description": "“We made some assumptions,” the program chief said. “Many of those assumptions did not ring true.”",
+      "feedName": "Defense One"
+    },
+    {
+      "title": "MDA Space Completes Acquisition of Majority Stake in France’s CLS",
+      "link": "https://satnews.com/2026/12/16/mda-space-completes-acquisition-of-majority-stake-in-frances-cls/",
+      "pubDate": "Thu, 17 Dec 2026 00:09:29 +0000",
+      "description": "Canadian space technology prime MDA Space has completed its previously announced acquisition of a majority interest in Collecte Localisation Satellites (CLS), the French artificial intelligence, Earth observation, and satellite Internet [&#8230;]",
+      "feedName": "Satnews"
+    },
+    {
+      "title": "Viasat and ESA Launch New ELEOSYS Initiative for European D2D",
+      "link": "https://www.satellitetoday.com/connectivity/2026/12/16/viasat-and-esa-launch-new-eleosys-initiative-for-european-d2d/",
+      "pubDate": "Wed, 16 Dec 2026 21:08:03 +0000",
+      "description": "Viasat and the European Space Agency (ESA) announced a new initiative in Europe for direct-to-device (D2D) called ELEOSYS, a multi-year project to advance Low-Earth Orbit (LEO) technology for D2D and [&#8230;]\nThe post Viasat and ESA Launch New ELEOSYS Initiative for European D2D appeared first on V",
+      "feedName": "Via Satellite"
+    },
+    {
+      "title": "New Sentinel ICBM costs rise again in newest estimate, up to $185 billion",
+      "link": "https://breakingdefense.com/2026/12/new-us-icbm-costs-rise-again-in-newest-estimate-up-to-185-billion/",
+      "pubDate": "Wed, 16 Dec 2026 20:19:29 +0000",
+      "description": "Officials are aiming for a lower bound cost of $155 billion, reasoning that the multi-decade effort could present some opportunities for cost savings.\n",
+      "feedName": "Breaking Defense"
+    },
+    {
+      "title": "ESA Member States Approve €260 Million Reallocation for European Crew Transport and Lunar Programs",
+      "link": "https://satnews.com/2026/12/16/esa-member-states-approve-e260-million-reallocation-for-european-crew-transport-and-lunar-programs/",
+      "pubDate": "Wed, 16 Dec 2026 19:20:01 +0000",
+      "description": "European Space Agency (ESA) member governments unanimously approved redirecting €260 million ($280 million) in funding originally allocated to NASA&#8217;s cancelled lunar Gateway station into early development of a European crew-transport [&#8230;]",
+      "feedName": "Satnews"
+    },
     {
       "title": "Nuclear threats justify further investment in the Sentinel ICBM",
       "link": "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm/",
@@ -86,34 +163,6 @@
       "feedName": "SpaceWatch Global"
     },
     {
-      "title": "Montenegro is the new Luxembourg",
-      "link": "https://www.rapporteur.com/news/rapporteur-am-montenegro-is-the-new-luxembourg/",
-      "pubDate": "Tue, 15 Dec 2026 06:32:47 +0000",
-      "description": "Also, in Tuesday's edition: Kallas in Israel",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "Europe must aim higher than a reset with Israel",
-      "link": "https://www.rapporteur.com/opinion/europe-must-aim-higher-than-a-reset-with-israel/",
-      "pubDate": "Tue, 15 Dec 2026 03:00:46 +0000",
-      "description": "As Kaja Kallas travels to Israel, Europe has a rare opportunity to reshape the dynamics of the Israeli-Palestinian conflict",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "Telespazio Renews WTA Tier 4 Certification for Lario Space Centre",
-      "link": "https://satnews.com/2026/12/14/telespazio-renews-wta-tier-4-certification-for-lario-space-centre/",
-      "pubDate": "Tue, 15 Dec 2026 00:30:06 +0000",
-      "description": "Telespazio has achieved Tier 4 recertification from the World Teleport Association (WTA) for its Lario Space Centre in northern Italy, according to an announcement released on Dec. 14, 2026. The [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
-      "title": "French MEP Rima Hassan sanctioned over Israeli flag incident",
-      "link": "https://www.rapporteur.com/news/french-mep-rima-hassan-sanctioned-over-israeli-flag-incident/",
-      "pubDate": "Mon, 14 Dec 2026 18:11:01 +0000",
-      "description": "Hassan is barred from representing Parliament for two months and loses 15 days of her daily allowance",
-      "feedName": "Euractiv"
-    },
-    {
       "title": "Iceye Tactical Access Upgrade Brings Faster Satellite Imagery to Customers",
       "link": "https://www.satellitetoday.com/imagery-and-sensing/2026/12/14/iceye-tactical-access-upgrade-brings-faster-satellite-imagery-to-customers/",
       "pubDate": "Mon, 14 Dec 2026 16:32:32 +0000",
@@ -140,27 +189,6 @@
       "pubDate": "Sat, 12 Dec 2026 06:00:24 +0000",
       "description": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of Space Transportation Géraldine Naja explained that ArianeGroup and SSC Space would make a go/no-go decision before the end of November,",
       "feedName": "European Spaceflight"
-    },
-    {
-      "title": "Planet Wins Huge European Defense Deal",
-      "link": "https://www.satellitetoday.com/government-military/2026/12/11/planet-wins-huge-european-defense-deal/",
-      "pubDate": "Fri, 11 Dec 2026 16:35:44 +0000",
-      "description": "Planet Labs (Planet) has won a huge multi-year European defense deal worth 450 million euros ($487.6 million). It is a contract expansion deal with a European defense and intelligence customer [&#8230;]\nThe post Planet Wins Huge European Defense Deal appeared first on Via Satellite.\n",
-      "feedName": "Via Satellite"
-    },
-    {
-      "title": "Planet Expands European Defense Business With €450 Million Satellite Capacity Agreement",
-      "link": "https://spacewatch.global/2026/12/planet-expands-european-defense-business-with-e450-million-satellite-capacity-agreement/",
-      "pubDate": "Fri, 11 Dec 2026 07:00:00 +0000",
-      "description": "Planet has signed a €450 million multi-year contract expansion with an unnamed European defense and intelligence customer for dedicated satellite capacity, data and analytics. Signed in November and announced on December 10, 2026, the agreement will support wider European peace and security.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "Germany Begins Responsive Launch Demonstration to Strengthen Space Defense",
-      "link": "https://spacewatch.global/2026/12/germany-begins-responsive-launch-demonstration-to-strengthen-space-defense/",
-      "pubDate": "Fri, 11 Dec 2026 07:00:00 +0000",
-      "description": "Germany has awarded contracts to Berlin Space Technologies and Reflex Aerospace for the development of four satellites under its Responsive Launch Demonstration, an initiative designed to strengthen the country's ability to protect its orbital infrastructure and rapidly replace spacecraft that becom",
-      "feedName": "SpaceWatch Global"
     },
     {
       "title": "NATO DIANA Backs Dozens of Space Startups",
@@ -198,81 +226,11 @@
       "feedName": "War on the Rocks"
     },
     {
-      "title": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
-      "link": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/",
-      "pubDate": "Wed, 09 Dec 2026 07:16:54 +0000",
-      "description": "Finnish satellite builder and operator ICEYE has officially submitted its €2.05 billion takeover offer for Italian rocket builder Avio to the country’s financial markets regulator. In a 7 December announcement, ICEYE confirmed that its Italian subsidiary, Iris 2, had submitted its offer document to ",
-      "feedName": "European Spaceflight"
-    },
-    {
-      "title": "SeaK: Automated Coastal Change Detection for Croatia’s Inspection Services",
-      "link": "https://eomag.eu/seak-automated-coastal-change-detection-for-croatias-inspection-services/?utm_source=rss&utm_medium=rss&utm_campaign=seak-automated-coastal-change-detection-for-croatias-inspection-services",
-      "pubDate": "Tue, 08 Dec 2026 11:03:38 +0000",
-      "description": "Croatia’s coast is well protected on paper, detecting the violations is the hard part. SeaK screens the coast from Sentinel-2 and PlanetScope imagery, classifies each change as a transition between cover classes, and hands inspectors a location, a date range and a described intervention. Built by Oi",
-      "feedName": "EO Mag"
-    },
-    {
       "title": "How Iran Adapts to an Increasingly Hostile Iraq",
       "link": "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/",
       "pubDate": "Mon, 07 Dec 2026 08:30:03 +0000",
       "description": "Iran&#8217;s influence in Iraq is showing signs of diminishment, but so far Tehran still holds the strategic upper hand, carefully managing the boundary between confrontation and negative peace between Baghdad and Iran&#8217;s powerful Shiite militia allies. Since the U.S.-Israeli war against Iran s",
       "feedName": "War on the Rocks"
-    },
-    {
-      "title": "EXPANDEO 2027: Image Contest",
-      "link": "https://eomag.eu/expandeo-2027-image-contest/?utm_source=rss&utm_medium=rss&utm_campaign=expandeo-2027-image-contest",
-      "pubDate": "Thu, 03 Dec 2026 11:38:55 +0000",
-      "description": "Please note that this contest is open only to EARSC members. We are happy to announce a new opportunity to contribute to the main visual for EXPANDEO 2027! We are calling on all members to participate in our visual identity contest and we invite you to get creative by submitting a satellite image th",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "The European Earth Observation Industry Survey 2026 is out!",
-      "link": "https://eomag.eu/the-european-earth-observation-industry-survey-2026-is-out/?utm_source=rss&utm_medium=rss&utm_campaign=the-european-earth-observation-industry-survey-2026-is-out",
-      "pubDate": "Thu, 03 Dec 2026 11:16:46 +0000",
-      "description": "The European Earth Observation Industry Survey 2026 is out: the sector passes €3 billion in revenue The 11th edition of the European Earth Observation Industry Survey, developed with the support of the European Space Agency (ESA), shows a sector that has just crossed a symbolic line. For the first t",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "A Decision-Driven Agentic AI Framework for Earth Observation: A Flood Response Demonstrator",
-      "link": "https://eomag.eu/a-decision-driven-agentic-ai-framework-for-earth-observation-a-flood-response-demonstrator/?utm_source=rss&utm_medium=rss&utm_campaign=a-decision-driven-agentic-ai-framework-for-earth-observation-a-flood-response-demonstrator",
-      "pubDate": "Wed, 02 Dec 2026 12:38:30 +0000",
-      "description": "From Earth Observation to flood response decisions Effective disaster response requires more than identifying affected areas from satellite imagery. To bridge the gap between Earth Observation (EO) and operational decision-making, Indra Space has developed a decision-driven Agentic AI framework. Usi",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "Finding EO Partners in Africa",
-      "link": "https://eomag.eu/finding-eo-partners-in-africa/?utm_source=rss&utm_medium=rss&utm_campaign=finding-eo-partners-in-africa",
-      "pubDate": "Tue, 01 Dec 2026 10:49:37 +0000",
-      "description": "The African Earth Observation &#38; Geospatial Business Registry is now available on eoPAGES Africa. European organisations can use it to find collaborators for work ranging from agricultural monitoring to flood mapping. Ask a colleague who they know in a given country and you’ll probably come away ",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "From Satellite Image to Environmental Intelligence: 20 Years of EOMAP",
-      "link": "https://eomag.eu/from-satellite-image-to-environmental-intelligence-20-years-of-eomap/?utm_source=rss&utm_medium=rss&utm_campaign=from-satellite-image-to-environmental-intelligence-20-years-of-eomap",
-      "pubDate": "Tue, 01 Dec 2026 09:54:05 +0000",
-      "description": "Near Munich a passionate team has been developing award-winning Earth observation solutions since 2006. These help authorities and industry understand and protect the environment. Seefeld, November 2026. EOMAP is celebrating its 20th birthday: In 2006, physicist Dr. Thomas Heege, formerly a scientis",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "Hydramo Completes EO2GO – Copernicus to Smartphone with Smartwatch Support and Heatwave Edition",
-      "link": "https://eomag.eu/hydramo-completes-eo2go-copernicus-to-smartphone-with-smartwatch-support-and-heatwave-edition/?utm_source=rss&utm_medium=rss&utm_campaign=hydramo-completes-eo2go-copernicus-to-smartphone-with-smartwatch-support-and-heatwave-edition",
-      "pubDate": "Mon, 30 Nov 2026 16:12:14 +0000",
-      "description": "Dutch New Space venture expands Copernicus-powered Earth Observation from environmental monitoring to wildfire preparedness, response and smartwatch evacuation tool. Hydramo has completed its EO2GO mobile Earth Observation product range with expanded smartwatch support for EO2GO Wildfire Edition and",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "IRRISAT® in operation: an irrigation season seen from space",
-      "link": "https://eomag.eu/irrisat-in-operation-an-irrigation-season-seen-from-space/?utm_source=rss&utm_medium=rss&utm_campaign=irrisat-in-operation-an-irrigation-season-seen-from-space",
-      "pubDate": "Mon, 30 Nov 2026 16:01:09 +0000",
-      "description": "For each of thousands of parcels, an irrigation Consortium needs to know whether it was irrigated, with which crop and how much water it required. This article follows one irrigation season of IRRISAT®, Ariespace’s operational service, from Sentinel-2 time series to the volumes reported under Italy’",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "EO4WIND: Advancing Offshore Wind Farm Wake Characterisation Through Satellite Earth Observation",
-      "link": "https://eomag.eu/eo4wind-advancing-offshore-wind-farm-wake-characterisation-through-satellite-earth-observation/?utm_source=rss&utm_medium=rss&utm_campaign=eo4wind-advancing-offshore-wind-farm-wake-characterisation-through-satellite-earth-observation",
-      "pubDate": "Mon, 30 Nov 2026 15:43:49 +0000",
-      "description": "Offshore wind farm wake effects reduce wind speeds and energy production, creating financial risks for developers and operators. Understanding these effects is essential for improving energy yield assessments and supporting informed investment decisions. Through the EO4WIND project, TechWorks Marine",
-      "feedName": "EO Mag"
     },
     {
       "title": "The Ground Beneath the Cloud: Dispersion and Dependency in the Digital Age",
