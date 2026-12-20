@@ -1,6 +1,13 @@
 {
-  "generated": "2026-12-19T11:41:08.986Z",
+  "generated": "2026-12-20T11:48:58.492Z",
   "newsItems": [
+    {
+      "title": "WISeSat.Space Plans 2027 Post-Quantum Satellite Launches to Accelerate Orbital Cloud",
+      "link": "https://satnews.com/2026/12/19/wisesat-space-plans-2027-post-quantum-satellite-launches-to-accelerate-orbital-cloud/",
+      "pubDate": "Sat, 19 Dec 2026 14:47:36 +0000",
+      "description": "WISeSat.Space Holdings Corp. (NASDAQ: SAIQ) announced on Friday, Dec. 18, 2026, plans to conduct a series of satellite launches in 2027 incorporating post-quantum cryptography (PQC) hardware developed by its sister [&#8230;]",
+      "feedName": "Satnews"
+    },
     {
       "title": "Ovzon Secures Defense Renewal from NATO Customer",
       "link": "https://www.satellitetoday.com/government-military/2026/12/18/ovzon-secures-defense-renewal-from-nato-customer/",
@@ -189,13 +196,6 @@
       "pubDate": "Wed, 16 Dec 2026 21:47:23 -0500",
       "description": "“We made some assumptions,” the program chief said. “Many of those assumptions did not ring true.”",
       "feedName": "Defense One"
-    },
-    {
-      "title": "MDA Space Completes Acquisition of Majority Stake in France’s CLS",
-      "link": "https://satnews.com/2026/12/16/mda-space-completes-acquisition-of-majority-stake-in-frances-cls/",
-      "pubDate": "Thu, 17 Dec 2026 00:09:29 +0000",
-      "description": "Canadian space technology prime MDA Space has completed its previously announced acquisition of a majority interest in Collecte Localisation Satellites (CLS), the French artificial intelligence, Earth observation, and satellite Internet [&#8230;]",
-      "feedName": "Satnews"
     },
     {
       "title": "MDA Space Completes Acquisition of CLS, Expanding Geospatial Intelligence Capabilities",
