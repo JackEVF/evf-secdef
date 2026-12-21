@@ -1,6 +1,55 @@
 {
-  "generated": "2026-12-20T11:48:58.492Z",
+  "generated": "2026-12-21T14:37:45.184Z",
   "newsItems": [
+    {
+      "title": "Antenna Research Associates Merges with Cornet Technology to Expand Integrated RF and C5ISR Platform",
+      "link": "https://satnews.com/2026/12/21/antenna-research-associates-merges-with-cornet-technology-to-expand-integrated-rf-and-c5isr-platform/",
+      "pubDate": "Mon, 21 Dec 2026 14:34:11 +0000",
+      "description": "Antenna Research Associates (ARA) announced a merger with Cornet Technology on Monday, Dec. 21, 2026, combining ARA&#8217;s radio frequency (RF) front-end hardware and high-power amplifiers with Cornet&#8217;s secure voice, video, [&#8230;]",
+      "feedName": "Satnews"
+    },
+    {
+      "title": "Macron lands in Lebanon to celebrate Christmas with French peacekeepers: presidency",
+      "link": "https://www.rapporteur.com/news/macron-lands-in-lebanon-to-celebrate-christmas-with-french-peacekeepers-presidency/",
+      "pubDate": "Mon, 21 Dec 2026 13:40:10 +0000",
+      "description": "Israel's defence minister said Monday that UN peacekeepers deployed in southern Lebanon should redeploy ",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "The Sensing and Fusion Layer: Who Should Wire the Kill Chain Together?",
+      "link": "https://warontherocks.com/cogs-of-war/the-sensing-and-fusion-layer-who-should-wire-the-kill-chain-together/",
+      "pubDate": "Mon, 21 Dec 2026 09:00:07 +0000",
+      "description": "Militaries have always had to piece together a picture of the battlefield from scattered sources. Drone swarms, hypersonic missiles, and a contested electromagnetic spectrum have made that much harder. Jim Rebesco (Striveworks), Brian Morrison (Lyntris), and Frank Bantell (Smack Technologies) join t",
+      "feedName": "War on the Rocks"
+    },
+    {
+      "title": "EXCLUSIVE: Von der Leyen dispatches closest aide to Israel",
+      "link": "https://www.rapporteur.com/news/exclusive-von-der-leyen-dispatches-closest-aide-to-israel/",
+      "pubDate": "Mon, 21 Dec 2026 08:21:42 +0000",
+      "description": "Björn Seibert will meet the team of Gadi Eisenkot, the new Israeli prime minister ",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "Von der Leyen’s man in Israel",
+      "link": "https://www.rapporteur.com/news/rapporteur-am-von-der-leyens-man-in-israel/",
+      "pubDate": "Mon, 21 Dec 2026 06:21:39 +0000",
+      "description": "Also, in Monday's edition: Canada’s associate ambitions",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "ESA to Launch European Crew Capsule Call as Early as February 2027",
+      "link": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
+      "pubDate": "Mon, 21 Dec 2026 06:00:03 +0000",
+      "description": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome on 15 December, member states agreed to reallocate €100 million in previously s",
+      "feedName": "European Spaceflight"
+    },
+    {
+      "title": "EU regions seek a greater say in Europe’s defence build-up",
+      "link": "https://www.rapporteur.com/news/eu-regions-seek-a-greater-say-in-europes-defence-build-up/",
+      "pubDate": "Mon, 21 Dec 2026 03:00:29 +0000",
+      "description": "Military mobility, dual-use infrastructure and defence investment have a local impact, the Committee of Region says",
+      "feedName": "Euractiv"
+    },
     {
       "title": "WISeSat.Space Plans 2027 Post-Quantum Satellite Launches to Accelerate Orbital Cloud",
       "link": "https://satnews.com/2026/12/19/wisesat-space-plans-2027-post-quantum-satellite-launches-to-accelerate-orbital-cloud/",
@@ -128,13 +177,6 @@
       "feedName": "Satnews"
     },
     {
-      "title": "BAE Systems Wins $156 Million Navy Contract for NAWCAD WOLF C5ISR Kitting",
-      "link": "https://satnews.com/2026/12/17/bae-systems-wins-156-million-navy-contract-for-nawcad-wolf-c5isr-kitting/",
-      "pubDate": "Thu, 17 Dec 2026 14:02:28 +0000",
-      "description": "BAE Systems has been selected as prime contractor for the Integrated Command, Control and Intel Systems (IC2&#38;IS) Kitting program supporting the U.S. Navy&#8217;s Naval Air Warfare Center Aircraft Division (NAWCAD) [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
       "title": "ESA IMM 2026 Rome – Matthias Maurer: “One Door Closed, Three Have Opened”",
       "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-matthias-maurer-one-door-closed-three-have-opened/",
       "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
@@ -184,13 +226,6 @@
       "feedName": "SpaceWatch Global"
     },
     {
-      "title": "European Defence Fund Allocates €50 Million to Responsive Space in 2027 Work Program",
-      "link": "https://spacewatch.global/2026/12/european-defence-fund-allocates-e50-million-to-responsive-space-in-2027-work-program/",
-      "pubDate": "Thu, 17 Dec 2026 07:00:00 +0000",
-      "description": "The European Commission has allocated €50 million to space research and development under the European Defence Fund (EDF) Work Programme 2027, which also incorporates space-related capabilities into several broader defense technology projects. ",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "The estimated cost of the Sentinel ICBM program has doubled",
       "link": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
       "pubDate": "Wed, 16 Dec 2026 21:47:23 -0500",
@@ -198,24 +233,10 @@
       "feedName": "Defense One"
     },
     {
-      "title": "MDA Space Completes Acquisition of CLS, Expanding Geospatial Intelligence Capabilities",
-      "link": "https://spacewatch.global/2026/12/mda-space-completes-acquisition-of-cls-expanding-geospatial-intelligence-capabilities/",
-      "pubDate": "Wed, 16 Dec 2026 07:00:00 +0000",
-      "description": "MDA Space has completed its acquisition of a majority stake in French satellite services company Collecte Localisation Satellites, representing a significant step in its vertical integration strategy and extending its business into Earth observation analytics and satellite-enabled intelligence servi",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
       "link": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
       "pubDate": "Mon, 14 Dec 2026 06:00:26 +0000",
       "description": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite communications constellation. Speaking during a 10 December webinar, European Commission IRIS2 Critical Interfaces Manager Helmut Spi",
-      "feedName": "European Spaceflight"
-    },
-    {
-      "title": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
-      "link": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/",
-      "pubDate": "Sat, 12 Dec 2026 06:00:24 +0000",
-      "description": "The European Space Agency has confirmed that the first flight of its Themis reusable rocket demonstrator will not take place in 2026. On 22 October, ESA Director of Space Transportation Géraldine Naja explained that ArianeGroup and SSC Space would make a go/no-go decision before the end of November,",
       "feedName": "European Spaceflight"
     },
     {
