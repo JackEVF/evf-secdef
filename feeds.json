@@ -1,6 +1,48 @@
 {
-  "generated": "2026-12-21T14:37:45.184Z",
+  "generated": "2026-12-22T13:42:21.841Z",
   "newsItems": [
+    {
+      "title": "European hypersonic interceptor project secures €100 million from EDF",
+      "link": "https://www.rapporteur.com/news/european-hypersonic-interceptor-project-secures-e100-million-from-edf/",
+      "pubDate": "Tue, 22 Dec 2026 11:34:52 +0000",
+      "description": "The MBDA-led consortium now brings together 36 industrial partners from 17 countries",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "EU hits out at US chip export curbs",
+      "link": "https://www.rapporteur.com/news/eu-hits-out-at-us-chip-export-curbs/",
+      "pubDate": "Tue, 22 Dec 2026 08:47:54 +0000",
+      "description": "Brussels warns the measures would hit Washington's closest allies, while ASML fears further disruption to global supply chains",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "Gilmour Space Secures Approvals for First Hypersonic Test Flight",
+      "link": "https://spacewatch.global/2026/12/gilmour-space-secures-approvals-for-first-hypersonic-test-flight/",
+      "pubDate": "Tue, 22 Dec 2026 07:00:00 +0000",
+      "description": "Gilmour Space Technologies has secured regulatory approval for its first hypersonic suborbital test flight, clearing the way for the company to attempt its Hyperflight-1 mission from Bowen Orbital Spaceport in North Queensland.",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
+      "link": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
+      "pubDate": "Tue, 22 Dec 2026 06:00:50 +0000",
+      "description": "The UK Government has confirmed that it will not seek to participate in the European Union’s €15.6 billion IRIS2 secure satellite communications programme, despite indications from the European Space Agency that it would welcome the UK’s participation. In an 18 December written parliamentary answer,",
+      "feedName": "European Spaceflight"
+    },
+    {
+      "title": "Capital Intensity, Reusability Thresholds, and Pad Scarcity Slow New U.S. Launch Entrants",
+      "link": "https://satnews.com/2026/12/21/capital-intensity-reusability-thresholds-and-pad-scarcity-slow-new-u-s-launch-entrants/",
+      "pubDate": "Mon, 21 Dec 2026 20:56:57 +0000",
+      "description": "Persistent launch delays affecting Blue Origin&#8217;s heavy-lift New Glenn vehicle have disrupted deployment schedules for major low Earth orbit (LEO) constellation operators including AST SpaceMobile and Amazon Leo throughout 2026, [&#8230;]",
+      "feedName": "Satnews"
+    },
+    {
+      "title": "American Rheinmetall, Turkish firm Desan offer competing frigate shipyard plans",
+      "link": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership/",
+      "pubDate": "Mon, 21 Dec 2026 15:38:03 +0000",
+      "description": "Rheinmetall unveiled the design for the frigate in August for a “procurement project” in North America. \n",
+      "feedName": "Breaking Defense"
+    },
     {
       "title": "Antenna Research Associates Merges with Cornet Technology to Expand Integrated RF and C5ISR Platform",
       "link": "https://satnews.com/2026/12/21/antenna-research-associates-merges-with-cornet-technology-to-expand-integrated-rf-and-c5isr-platform/",
@@ -42,6 +84,13 @@
       "pubDate": "Mon, 21 Dec 2026 06:00:03 +0000",
       "description": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome on 15 December, member states agreed to reallocate €100 million in previously s",
       "feedName": "European Spaceflight"
+    },
+    {
+      "title": "AI is disrupting entry-level jobs. Can schools keep up?",
+      "link": "https://www.rapporteur.com/opinion/ai-is-killing-entry-level-jobs-schools-need-to-catch-up/",
+      "pubDate": "Mon, 21 Dec 2026 03:00:45 +0000",
+      "description": "If governments don't move faster, employers will be left to close the gap",
+      "feedName": "Euractiv"
     },
     {
       "title": "EU regions seek a greater say in Europe’s defence build-up",
@@ -135,20 +184,6 @@
       "feedName": "European Spaceflight"
     },
     {
-      "title": "Eutelsat CEO Says OneWeb and IRIS² Will Rival SpaceX’s Starshield",
-      "link": "https://satnews.com/2026/12/17/eutelsat-ceo-says-oneweb-and-iris%c2%b2-will-rival-spacexs-starshield/",
-      "pubDate": "Thu, 17 Dec 2026 22:52:08 +0000",
-      "description": "Eutelsat Chief Executive Officer Jean-François Fallacher stated in a Dec. 16, 2026 interview with Reuters that the company&#8217;s OneWeb low Earth orbit (LEO) satellite constellation could eventually provide a sovereign [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
-      "title": "Europe selects MBDA-led consortium to advance hypersonic interceptor program",
-      "link": "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program/",
-      "pubDate": "Thu, 17 Dec 2026 20:08:31 +0000",
-      "description": "The HYDIS offer centres on Aquila, a hypersonic interceptor that MBDA will manufacture, which the company says is also able to stop ballistic missiles reaching 3,500 kilometers.\n",
-      "feedName": "Breaking Defense"
-    },
-    {
       "title": "ESA IMM 2026 Rome – “We’re Ready to Work”: Christine Klein & Daniel Neuenschwander on What Happens Monday",
       "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-were-ready-to-work-christine-klein-daniel-neuenschwander-on-what-happens-monday/",
       "pubDate": "Thu, 17 Dec 2026 16:00:00 +0000",
@@ -170,14 +205,7 @@
       "feedName": "SpaceWatch Global"
     },
     {
-      "title": "ICEYE-Led Consortium Completes Finland F-35 Space-Based ISR Project Two Years Ahead of Schedule",
-      "link": "https://satnews.com/2026/12/17/iceye-led-consortium-completes-finland-f-35-space-based-isr-project-two-years-ahead-of-schedule/",
-      "pubDate": "Thu, 17 Dec 2026 14:26:25 +0000",
-      "description": "An ICEYE-led defense and technology consortium has completed its contribution to Finland&#8217;s F-35 industrial participation program two years ahead of schedule, marking the first project finished under the initiative for [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
-      "title": "ESA IMM 2026 Rome – Matthias Maurer: “One Door Closed, Three Have Opened”",
+      "title": "ESA IMM 2026 Rome – Matthias Maurer: “One Door Closed, Three Have Opened��",
       "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-matthias-maurer-one-door-closed-three-have-opened/",
       "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
       "description": "From the ESA Intermediate Ministerial Meeting in Rome, astronaut Dr. Matthias Maurer joins Torsten Kriening to recall Rome 1985 and the Hermes that never flew, outline three historic decisions on the table, showcase the LUNA facility in Cologne, and explain why one closed door has opened three more.",
@@ -205,13 +233,6 @@
       "feedName": "SpaceWatch Global"
     },
     {
-      "title": "ESA IMM 2026 Rome – Marco Sieber: “A Strong Partner, Not a Customer”",
-      "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-marco-sieber-a-strong-partner-not-a-customer/",
-      "pubDate": "Thu, 17 Dec 2026 09:30:00 +0000",
-      "description": "From the ESA Intermediate Ministerial Meeting in Rome, career astronaut Marco Sieber joins Torsten Kriening on what European human launch capability would mean - being a strong partner rather than a customer, inspiring a generation that need not leave Europe, and why many people still don't know ESA",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
       "link": "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/",
       "pubDate": "Thu, 17 Dec 2026 09:00:12 +0000",
@@ -219,25 +240,11 @@
       "feedName": "War on the Rocks"
     },
     {
-      "title": "ICEYE-Led Consortium Demonstrates Space-Based ISR Capability for Finland’s F-35 Program",
-      "link": "https://spacewatch.global/2026/12/iceye-led-consortium-demonstrates-space-based-isr-capability-for-finlands-f-35-program/",
-      "pubDate": "Thu, 17 Dec 2026 07:00:00 +0000",
-      "description": "An ICEYE-led consortium has completed its contribution to the industrial participation component of Finland's procurement of 64 F-35A fighter jets from Lockheed Martin. The consortium's project focused on demonstrating a space-based ISR capability that combines radar satellite imagery with AI-enable",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "The estimated cost of the Sentinel ICBM program has doubled",
       "link": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
       "pubDate": "Wed, 16 Dec 2026 21:47:23 -0500",
       "description": "“We made some assumptions,” the program chief said. “Many of those assumptions did not ring true.”",
       "feedName": "Defense One"
-    },
-    {
-      "title": "EU Preparing to Award Arianespace 22-Launch Contract for IRIS2",
-      "link": "https://europeanspaceflight.com/eu-preparing-to-award-arianespace-22-launch-contract-for-iris2/",
-      "pubDate": "Mon, 14 Dec 2026 06:00:26 +0000",
-      "description": "The European Commission has signed an initial agreement with Arianespace for 22 launches aboard Ariane 6 rockets to deploy the European Union’s IRIS2 secure satellite communications constellation. Speaking during a 10 December webinar, European Commission IRIS2 Critical Interfaces Manager Helmut Spi",
-      "feedName": "European Spaceflight"
     },
     {
       "title": "Finding the gaps in space situational awareness",
@@ -342,13 +349,6 @@
       "link": "https://warontherocks.com/what-israels-election-results-mean-for-the-middle-east-and-beyond/",
       "pubDate": "Thu, 29 Oct 2026 18:15:57 +0000",
       "description": "Israeli elections on Oct. 27 produced a complex result, with neither Prime Minister Benjamin Netanyahu&#8217;s bloc nor the opposition alliance, led by Gadi Eisenkot, winning enough seats in the Knesset to form a government. The opposition faces a tricky choice: attempt to form a unity government wi",
-      "feedName": "War on the Rocks"
-    },
-    {
-      "title": "Jihadism’s Global Struggle, and Where It’s Gaining",
-      "link": "https://warontherocks.com/jihadisms-global-struggle-and-where-its-gaining/",
-      "pubDate": "Wed, 28 Oct 2026 19:45:24 +0000",
-      "description": "In 2018, Barak Mendelsohn wrote,&#160;&#8220;Bound to Fail: Transnational Jihadism and the Aggregation Problem,&#8221;&#160;where he argued that transnational jihadist groups like al-Qaeda and the Islamic State would continue failing to turn local victories into a lasting caliphate, allowing counter",
       "feedName": "War on the Rocks"
     }
   ],
