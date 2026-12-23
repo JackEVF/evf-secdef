@@ -1,6 +1,27 @@
 {
-  "generated": "2026-12-22T13:42:21.841Z",
+  "generated": "2026-12-23T13:22:09.011Z",
   "newsItems": [
+    {
+      "title": "Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming",
+      "link": "https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/",
+      "pubDate": "Wed, 23 Dec 2026 09:00:31 +0000",
+      "description": "A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were mostly involuntary transfers from manned aircraft and were suppo",
+      "feedName": "War on the Rocks"
+    },
+    {
+      "title": "Telesat GEO Negotiates Strategic Financing Ahead of Jan. 18 Debt Update",
+      "link": "https://satnews.com/2026/12/22/telesat-geo-negotiates-strategic-financing-ahead-of-jan-18-debt-update/",
+      "pubDate": "Tue, 22 Dec 2026 16:50:10 +0000",
+      "description": "Telesat Corporation disclosed on Monday, Dec. 21, 2026, that its legacy geostationary orbit (GEO) subsidiary is engaged in negotiations regarding one or more potential strategic financing transactions, with a formal [&#8230;]",
+      "feedName": "Satnews"
+    },
+    {
+      "title": "Lithuania approves windfall profits tax on oil to fund defence spending",
+      "link": "https://www.rapporteur.com/news/lithuania-approves-windfall-profits-tax-on-oil-to-fund-defence-spending/",
+      "pubDate": "Tue, 22 Dec 2026 13:19:23 +0000",
+      "description": "The money will go into a state defence fund set up in 2024 to finance additional military purchases ",
+      "feedName": "Euractiv"
+    },
     {
       "title": "European hypersonic interceptor project secures €100 million from EDF",
       "link": "https://www.rapporteur.com/news/european-hypersonic-interceptor-project-secures-e100-million-from-edf/",
@@ -100,13 +121,6 @@
       "feedName": "Euractiv"
     },
     {
-      "title": "WISeSat.Space Plans 2027 Post-Quantum Satellite Launches to Accelerate Orbital Cloud",
-      "link": "https://satnews.com/2026/12/19/wisesat-space-plans-2027-post-quantum-satellite-launches-to-accelerate-orbital-cloud/",
-      "pubDate": "Sat, 19 Dec 2026 14:47:36 +0000",
-      "description": "WISeSat.Space Holdings Corp. (NASDAQ: SAIQ) announced on Friday, Dec. 18, 2026, plans to conduct a series of satellite launches in 2027 incorporating post-quantum cryptography (PQC) hardware developed by its sister [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
       "title": "Ovzon Secures Defense Renewal from NATO Customer",
       "link": "https://www.satellitetoday.com/government-military/2026/12/18/ovzon-secures-defense-renewal-from-nato-customer/",
       "pubDate": "Fri, 18 Dec 2026 22:15:18 +0000",
@@ -191,48 +205,6 @@
       "feedName": "SpaceWatch Global"
     },
     {
-      "title": "Commission approves €12.7bn in extra SAFE defence spending",
-      "link": "https://www.rapporteur.com/news/commission-greenlights-e12-7bn-in-additional-safe-requests/",
-      "pubDate": "Thu, 17 Dec 2026 15:30:29 +0000",
-      "description": "Over €3 billion has been earmarked for cooperation with Ukraine",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "ESA IMM 2026 Rome – Walther Pelzer: “Europe Enters the Astronautic Space Age”",
-      "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-walther-pelzer-europe-enters-the-astronautic-space-age/",
-      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
-      "description": "From the ESA Intermediate Ministerial Meeting in Rome, DLR's Walther Pelzer joins Torsten Kriening with the results in - a resolution tasking ESA with a human-rated capsule, €260 million redirected, the European Service Module as Germany's cornerstone, and Europe entering the astronautic space age.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "ESA IMM 2026 Rome – Matthias Maurer: “One Door Closed, Three Have Opened��",
-      "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-matthias-maurer-one-door-closed-three-have-opened/",
-      "pubDate": "Thu, 17 Dec 2026 14:00:00 +0000",
-      "description": "From the ESA Intermediate Ministerial Meeting in Rome, astronaut Dr. Matthias Maurer joins Torsten Kriening to recall Rome 1985 and the Hermes that never flew, outline three historic decisions on the table, showcase the LUNA facility in Cologne, and explain why one closed door has opened three more.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "Predictable funding and career opportunities are key to retaining Europe’s research talent, say Irish leaders",
-      "link": "https://www.rapporteur.com/news/predictable-funding-and-career-opportunities-are-key-to-retaining-europes-research-talent-say-irish-leaders/",
-      "pubDate": "Thu, 17 Dec 2026 13:00:27 +0000",
-      "description": "As the Marie Skłodowska-Curie Actions (MSCA) marks its 30th anniversary this year, discussions at its Presidency Conference in Dublin last month focused on how Europe can offer researchers sustainable and rewarding careers.  ",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "ESA IMM 2026 Rome – Dorothee Bär: “Can We Afford Not To?”",
-      "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-dorothee-bar-can-we-afford-not-to/",
-      "pubDate": "Thu, 17 Dec 2026 11:00:00 +0000",
-      "description": "From the ESA Intermediate Ministerial Meeting in Rome, Germany's Minister for Research, Technology and Space Dorothee Bär joins Torsten Kriening to defend geo-return, champion Germany's startup ecosystem, call for a Heavy Launcher Challenge, and argue that the real question is whether Europe can aff",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "ESA IMM 2026 Rome – Josef Aschbacher: “Today Is the Kickoff of an Apollo Moment”",
-      "link": "https://spacewatch.global/2026/12/esa-imm-2026-rome-josef-aschbacher-today-is-the-kickoff-of-an-apollo-moment/",
-      "pubDate": "Thu, 17 Dec 2026 10:00:00 +0000",
-      "description": "From the ESA Intermediate Ministerial Meeting in Rome, Director General Dr. Josef Aschbacher joins Torsten Kriening to make the case for a European human spaceflight capability - why the meeting was brought forward by a year, why €10 billion invested in Europe beats €5 billion spent abroad, and why ",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
       "link": "https://warontherocks.com/cogs-of-war/military-readiness-in-an-age-of-contractor-managed-infrastructure/",
       "pubDate": "Thu, 17 Dec 2026 09:00:12 +0000",
@@ -245,13 +217,6 @@
       "pubDate": "Wed, 16 Dec 2026 21:47:23 -0500",
       "description": "“We made some assumptions,” the program chief said. “Many of those assumptions did not ring true.”",
       "feedName": "Defense One"
-    },
-    {
-      "title": "Finding the gaps in space situational awareness",
-      "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
-      "pubDate": "Wed, 09 Dec 2026 18:01:26 +0000",
-      "description": "\nIn this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and [&#8230;]\nThe post Finding the gaps in space situational awareness appeared first on SpaceNews.\n",
-      "feedName": "SpaceNews"
     },
     {
       "title": "Rethinking European Collective Defense, Without Relying as Much on America",
@@ -349,6 +314,13 @@
       "link": "https://warontherocks.com/what-israels-election-results-mean-for-the-middle-east-and-beyond/",
       "pubDate": "Thu, 29 Oct 2026 18:15:57 +0000",
       "description": "Israeli elections on Oct. 27 produced a complex result, with neither Prime Minister Benjamin Netanyahu&#8217;s bloc nor the opposition alliance, led by Gadi Eisenkot, winning enough seats in the Knesset to form a government. The opposition faces a tricky choice: attempt to form a unity government wi",
+      "feedName": "War on the Rocks"
+    },
+    {
+      "title": "Jihadism’s Global Struggle, and Where It’s Gaining",
+      "link": "https://warontherocks.com/jihadisms-global-struggle-and-where-its-gaining/",
+      "pubDate": "Wed, 28 Oct 2026 19:45:24 +0000",
+      "description": "In 2018, Barak Mendelsohn wrote,&#160;&#8220;Bound to Fail: Transnational Jihadism and the Aggregation Problem,&#8221;&#160;where he argued that transnational jihadist groups like al-Qaeda and the Islamic State would continue failing to turn local victories into a lasting caliphate, allowing counter",
       "feedName": "War on the Rocks"
     }
   ],
