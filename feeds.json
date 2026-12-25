@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T13:30:12.227Z",
+  "generated": "2026-12-25T13:19:55.840Z",
   "newsItems": [
     {
       "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
@@ -77,13 +77,6 @@
       "pubDate": "Mon, 21 Dec 2026 20:56:57 +0000",
       "description": "Persistent launch delays affecting Blue Origin&#8217;s heavy-lift New Glenn vehicle have disrupted deployment schedules for major low Earth orbit (LEO) constellation operators including AST SpaceMobile and Amazon Leo throughout 2026, [&#8230;]",
       "feedName": "Satnews"
-    },
-    {
-      "title": "American Rheinmetall, Turkish firm Desan offer competing frigate shipyard plans",
-      "link": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership/",
-      "pubDate": "Mon, 21 Dec 2026 15:38:03 +0000",
-      "description": "Rheinmetall unveiled the design for the frigate in August for a “procurement project” in North America. \n",
-      "feedName": "Breaking Defense"
     },
     {
       "title": "Antenna Research Associates Merges with Cornet Technology to Expand Integrated RF and C5ISR Platform",
@@ -233,74 +226,11 @@
       "feedName": "War on the Rocks"
     },
     {
-      "title": "SeaK: Automated Coastal Change Detection for Croatia’s Inspection Services",
-      "link": "https://eomag.eu/seak-automated-coastal-change-detection-for-croatias-inspection-services/?utm_source=rss&utm_medium=rss&utm_campaign=seak-automated-coastal-change-detection-for-croatias-inspection-services",
-      "pubDate": "Tue, 08 Dec 2026 11:03:38 +0000",
-      "description": "Croatia’s coast is well protected on paper, detecting the violations is the hard part. SeaK screens the coast from Sentinel-2 and PlanetScope imagery, classifies each change as a transition between cover classes, and hands inspectors a location, a date range and a described intervention. Built by Oi",
-      "feedName": "EO Mag"
-    },
-    {
       "title": "How Iran Adapts to an Increasingly Hostile Iraq",
       "link": "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/",
       "pubDate": "Mon, 07 Dec 2026 08:30:03 +0000",
       "description": "Iran&#8217;s influence in Iraq is showing signs of diminishment, but so far Tehran still holds the strategic upper hand, carefully managing the boundary between confrontation and negative peace between Baghdad and Iran&#8217;s powerful Shiite militia allies. Since the U.S.-Israeli war against Iran s",
       "feedName": "War on the Rocks"
-    },
-    {
-      "title": "EXPANDEO 2027: Image Contest",
-      "link": "https://eomag.eu/expandeo-2027-image-contest/?utm_source=rss&utm_medium=rss&utm_campaign=expandeo-2027-image-contest",
-      "pubDate": "Thu, 03 Dec 2026 11:38:55 +0000",
-      "description": "Please note that this contest is open only to EARSC members. We are happy to announce a new opportunity to contribute to the main visual for EXPANDEO 2027! We are calling on all members to participate in our visual identity contest and we invite you to get creative by submitting a satellite image th",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "The European Earth Observation Industry Survey 2026 is out!",
-      "link": "https://eomag.eu/the-european-earth-observation-industry-survey-2026-is-out/?utm_source=rss&utm_medium=rss&utm_campaign=the-european-earth-observation-industry-survey-2026-is-out",
-      "pubDate": "Thu, 03 Dec 2026 11:16:46 +0000",
-      "description": "The European Earth Observation Industry Survey 2026 is out: the sector passes €3 billion in revenue The 11th edition of the European Earth Observation Industry Survey, developed with the support of the European Space Agency (ESA), shows a sector that has just crossed a symbolic line. For the first t",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "A Decision-Driven Agentic AI Framework for Earth Observation: A Flood Response Demonstrator",
-      "link": "https://eomag.eu/a-decision-driven-agentic-ai-framework-for-earth-observation-a-flood-response-demonstrator/?utm_source=rss&utm_medium=rss&utm_campaign=a-decision-driven-agentic-ai-framework-for-earth-observation-a-flood-response-demonstrator",
-      "pubDate": "Wed, 02 Dec 2026 12:38:30 +0000",
-      "description": "From Earth Observation to flood response decisions Effective disaster response requires more than identifying affected areas from satellite imagery. To bridge the gap between Earth Observation (EO) and operational decision-making, Indra Space has developed a decision-driven Agentic AI framework. Usi",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "Finding EO Partners in Africa",
-      "link": "https://eomag.eu/finding-eo-partners-in-africa/?utm_source=rss&utm_medium=rss&utm_campaign=finding-eo-partners-in-africa",
-      "pubDate": "Tue, 01 Dec 2026 10:49:37 +0000",
-      "description": "The African Earth Observation &#38; Geospatial Business Registry is now available on eoPAGES Africa. European organisations can use it to find collaborators for work ranging from agricultural monitoring to flood mapping. Ask a colleague who they know in a given country and you’ll probably come away ",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "From Satellite Image to Environmental Intelligence: 20 Years of EOMAP",
-      "link": "https://eomag.eu/from-satellite-image-to-environmental-intelligence-20-years-of-eomap/?utm_source=rss&utm_medium=rss&utm_campaign=from-satellite-image-to-environmental-intelligence-20-years-of-eomap",
-      "pubDate": "Tue, 01 Dec 2026 09:54:05 +0000",
-      "description": "Near Munich a passionate team has been developing award-winning Earth observation solutions since 2006. These help authorities and industry understand and protect the environment. Seefeld, November 2026. EOMAP is celebrating its 20th birthday: In 2006, physicist Dr. Thomas Heege, formerly a scientis",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "Hydramo Completes EO2GO – Copernicus to Smartphone with Smartwatch Support and Heatwave Edition",
-      "link": "https://eomag.eu/hydramo-completes-eo2go-copernicus-to-smartphone-with-smartwatch-support-and-heatwave-edition/?utm_source=rss&utm_medium=rss&utm_campaign=hydramo-completes-eo2go-copernicus-to-smartphone-with-smartwatch-support-and-heatwave-edition",
-      "pubDate": "Mon, 30 Nov 2026 16:12:14 +0000",
-      "description": "Dutch New Space venture expands Copernicus-powered Earth Observation from environmental monitoring to wildfire preparedness, response and smartwatch evacuation tool. Hydramo has completed its EO2GO mobile Earth Observation product range with expanded smartwatch support for EO2GO Wildfire Edition and",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "IRRISAT® in operation: an irrigation season seen from space",
-      "link": "https://eomag.eu/irrisat-in-operation-an-irrigation-season-seen-from-space/?utm_source=rss&utm_medium=rss&utm_campaign=irrisat-in-operation-an-irrigation-season-seen-from-space",
-      "pubDate": "Mon, 30 Nov 2026 16:01:09 +0000",
-      "description": "For each of thousands of parcels, an irrigation Consortium needs to know whether it was irrigated, with which crop and how much water it required. This article follows one irrigation season of IRRISAT®, Ariespace’s operational service, from Sentinel-2 time series to the volumes reported under Italy’",
-      "feedName": "EO Mag"
-    },
-    {
-      "title": "EO4WIND: Advancing Offshore Wind Farm Wake Characterisation Through Satellite Earth Observation",
-      "link": "https://eomag.eu/eo4wind-advancing-offshore-wind-farm-wake-characterisation-through-satellite-earth-observation/?utm_source=rss&utm_medium=rss&utm_campaign=eo4wind-advancing-offshore-wind-farm-wake-characterisation-through-satellite-earth-observation",
-      "pubDate": "Mon, 30 Nov 2026 15:43:49 +0000",
-      "description": "Offshore wind farm wake effects reduce wind speeds and energy production, creating financial risks for developers and operators. Understanding these effects is essential for improving energy yield assessments and supporting informed investment decisions. Through the EO4WIND project, TechWorks Marine",
-      "feedName": "EO Mag"
     },
     {
       "title": "The Ground Beneath the Cloud: Dispersion and Dependency in the Digital Age",
