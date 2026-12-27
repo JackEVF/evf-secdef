@@ -1,6 +1,27 @@
 {
-  "generated": "2026-12-26T12:39:46.106Z",
+  "generated": "2026-12-27T12:52:07.780Z",
   "newsItems": [
+    {
+      "title": "Lebanon slams ‘dangerous escalation’ after Israeli strike kills Hezbollah commander",
+      "link": "https://www.rapporteur.com/news/lebanon-slams-dangerous-escalation-after-israeli-strike-kills-hezbollah-commander/",
+      "pubDate": "Sun, 27 Dec 2026 12:13:48 +0000",
+      "description": "Iran condemned the killing of Abu Issa as a 'terrorist act'",
+      "feedName": "Euractiv"
+    },
+    {
+      "title": "SpaceX Issues First On-Record Explanation for October Ukraine Starlink Speed Limits",
+      "link": "https://satnews.com/2026/12/26/spacex-issues-first-on-record-explanation-for-october-ukraine-starlink-speed-limits/",
+      "pubDate": "Sun, 27 Dec 2026 00:24:53 +0000",
+      "description": "SpaceX issued its first on-record explanation on Wednesday, Dec. 23, 2026, for the October satellite service disruptions in Ukraine, acknowledging that the company imposed velocity restrictions on Starlink terminals operating [&#8230;]",
+      "feedName": "Satnews"
+    },
+    {
+      "title": "Italy’s €1 Billion Iride Constellation Tests Commercial Sustainability of Publicly Funded EO Imagery",
+      "link": "https://satnews.com/2026/12/26/italys-e1-billion-iride-constellation-tests-commercial-sustainability-of-publicly-funded-eo-imagery/",
+      "pubDate": "Sun, 27 Dec 2026 00:19:41 +0000",
+      "description": "Italy&#8217;s €1 billion ($1.07 billion) Iride Earth observation (EO) program is serving as a critical test case for whether government-funded geospatial constellations can generate enough commercial revenue to finance their [&#8230;]",
+      "feedName": "Satnews"
+    },
     {
       "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
       "link": "https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/",
@@ -44,7 +65,7 @@
       "feedName": "Euractiv"
     },
     {
-      "title": "European hypersonic interceptor project secures €100 million from EDF",
+      "title": "European hypersonic interceptor project secures ���100 million from EDF",
       "link": "https://www.rapporteur.com/news/european-hypersonic-interceptor-project-secures-e100-million-from-edf/",
       "pubDate": "Tue, 22 Dec 2026 11:34:52 +0000",
       "description": "The MBDA-led consortium now brings together 36 industrial partners from 17 countries",
@@ -76,13 +97,6 @@
       "link": "https://satnews.com/2026/12/21/capital-intensity-reusability-thresholds-and-pad-scarcity-slow-new-u-s-launch-entrants/",
       "pubDate": "Mon, 21 Dec 2026 20:56:57 +0000",
       "description": "Persistent launch delays affecting Blue Origin&#8217;s heavy-lift New Glenn vehicle have disrupted deployment schedules for major low Earth orbit (LEO) constellation operators including AST SpaceMobile and Amazon Leo throughout 2026, [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
-      "title": "Antenna Research Associates Merges with Cornet Technology to Expand Integrated RF and C5ISR Platform",
-      "link": "https://satnews.com/2026/12/21/antenna-research-associates-merges-with-cornet-technology-to-expand-integrated-rf-and-c5isr-platform/",
-      "pubDate": "Mon, 21 Dec 2026 14:34:11 +0000",
-      "description": "Antenna Research Associates (ARA) announced a merger with Cornet Technology on Monday, Dec. 21, 2026, combining ARA&#8217;s radio frequency (RF) front-end hardware and high-power amplifiers with Cornet&#8217;s secure voice, video, [&#8230;]",
       "feedName": "Satnews"
     },
     {
@@ -226,11 +240,74 @@
       "feedName": "War on the Rocks"
     },
     {
+      "title": "SeaK: Automated Coastal Change Detection for Croatia’s Inspection Services",
+      "link": "https://eomag.eu/seak-automated-coastal-change-detection-for-croatias-inspection-services/?utm_source=rss&utm_medium=rss&utm_campaign=seak-automated-coastal-change-detection-for-croatias-inspection-services",
+      "pubDate": "Tue, 08 Dec 2026 11:03:38 +0000",
+      "description": "Croatia’s coast is well protected on paper, detecting the violations is the hard part. SeaK screens the coast from Sentinel-2 and PlanetScope imagery, classifies each change as a transition between cover classes, and hands inspectors a location, a date range and a described intervention. Built by Oi",
+      "feedName": "EO Mag"
+    },
+    {
       "title": "How Iran Adapts to an Increasingly Hostile Iraq",
       "link": "https://warontherocks.com/how-iran-adapts-to-an-increasingly-hostile-iraq/",
       "pubDate": "Mon, 07 Dec 2026 08:30:03 +0000",
       "description": "Iran&#8217;s influence in Iraq is showing signs of diminishment, but so far Tehran still holds the strategic upper hand, carefully managing the boundary between confrontation and negative peace between Baghdad and Iran&#8217;s powerful Shiite militia allies. Since the U.S.-Israeli war against Iran s",
       "feedName": "War on the Rocks"
+    },
+    {
+      "title": "EXPANDEO 2027: Image Contest",
+      "link": "https://eomag.eu/expandeo-2027-image-contest/?utm_source=rss&utm_medium=rss&utm_campaign=expandeo-2027-image-contest",
+      "pubDate": "Thu, 03 Dec 2026 11:38:55 +0000",
+      "description": "Please note that this contest is open only to EARSC members. We are happy to announce a new opportunity to contribute to the main visual for EXPANDEO 2027! We are calling on all members to participate in our visual identity contest and we invite you to get creative by submitting a satellite image th",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "The European Earth Observation Industry Survey 2026 is out!",
+      "link": "https://eomag.eu/the-european-earth-observation-industry-survey-2026-is-out/?utm_source=rss&utm_medium=rss&utm_campaign=the-european-earth-observation-industry-survey-2026-is-out",
+      "pubDate": "Thu, 03 Dec 2026 11:16:46 +0000",
+      "description": "The European Earth Observation Industry Survey 2026 is out: the sector passes €3 billion in revenue The 11th edition of the European Earth Observation Industry Survey, developed with the support of the European Space Agency (ESA), shows a sector that has just crossed a symbolic line. For the first t",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "A Decision-Driven Agentic AI Framework for Earth Observation: A Flood Response Demonstrator",
+      "link": "https://eomag.eu/a-decision-driven-agentic-ai-framework-for-earth-observation-a-flood-response-demonstrator/?utm_source=rss&utm_medium=rss&utm_campaign=a-decision-driven-agentic-ai-framework-for-earth-observation-a-flood-response-demonstrator",
+      "pubDate": "Wed, 02 Dec 2026 12:38:30 +0000",
+      "description": "From Earth Observation to flood response decisions Effective disaster response requires more than identifying affected areas from satellite imagery. To bridge the gap between Earth Observation (EO) and operational decision-making, Indra Space has developed a decision-driven Agentic AI framework. Usi",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "Finding EO Partners in Africa",
+      "link": "https://eomag.eu/finding-eo-partners-in-africa/?utm_source=rss&utm_medium=rss&utm_campaign=finding-eo-partners-in-africa",
+      "pubDate": "Tue, 01 Dec 2026 10:49:37 +0000",
+      "description": "The African Earth Observation &#38; Geospatial Business Registry is now available on eoPAGES Africa. European organisations can use it to find collaborators for work ranging from agricultural monitoring to flood mapping. Ask a colleague who they know in a given country and you’ll probably come away ",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "From Satellite Image to Environmental Intelligence: 20 Years of EOMAP",
+      "link": "https://eomag.eu/from-satellite-image-to-environmental-intelligence-20-years-of-eomap/?utm_source=rss&utm_medium=rss&utm_campaign=from-satellite-image-to-environmental-intelligence-20-years-of-eomap",
+      "pubDate": "Tue, 01 Dec 2026 09:54:05 +0000",
+      "description": "Near Munich a passionate team has been developing award-winning Earth observation solutions since 2006. These help authorities and industry understand and protect the environment. Seefeld, November 2026. EOMAP is celebrating its 20th birthday: In 2006, physicist Dr. Thomas Heege, formerly a scientis",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "Hydramo Completes EO2GO – Copernicus to Smartphone with Smartwatch Support and Heatwave Edition",
+      "link": "https://eomag.eu/hydramo-completes-eo2go-copernicus-to-smartphone-with-smartwatch-support-and-heatwave-edition/?utm_source=rss&utm_medium=rss&utm_campaign=hydramo-completes-eo2go-copernicus-to-smartphone-with-smartwatch-support-and-heatwave-edition",
+      "pubDate": "Mon, 30 Nov 2026 16:12:14 +0000",
+      "description": "Dutch New Space venture expands Copernicus-powered Earth Observation from environmental monitoring to wildfire preparedness, response and smartwatch evacuation tool. Hydramo has completed its EO2GO mobile Earth Observation product range with expanded smartwatch support for EO2GO Wildfire Edition and",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "IRRISAT® in operation: an irrigation season seen from space",
+      "link": "https://eomag.eu/irrisat-in-operation-an-irrigation-season-seen-from-space/?utm_source=rss&utm_medium=rss&utm_campaign=irrisat-in-operation-an-irrigation-season-seen-from-space",
+      "pubDate": "Mon, 30 Nov 2026 16:01:09 +0000",
+      "description": "For each of thousands of parcels, an irrigation Consortium needs to know whether it was irrigated, with which crop and how much water it required. This article follows one irrigation season of IRRISAT®, Ariespace’s operational service, from Sentinel-2 time series to the volumes reported under Italy’",
+      "feedName": "EO Mag"
+    },
+    {
+      "title": "EO4WIND: Advancing Offshore Wind Farm Wake Characterisation Through Satellite Earth Observation",
+      "link": "https://eomag.eu/eo4wind-advancing-offshore-wind-farm-wake-characterisation-through-satellite-earth-observation/?utm_source=rss&utm_medium=rss&utm_campaign=eo4wind-advancing-offshore-wind-farm-wake-characterisation-through-satellite-earth-observation",
+      "pubDate": "Mon, 30 Nov 2026 15:43:49 +0000",
+      "description": "Offshore wind farm wake effects reduce wind speeds and energy production, creating financial risks for developers and operators. Understanding these effects is essential for improving energy yield assessments and supporting informed investment decisions. Through the EO4WIND project, TechWorks Marine",
+      "feedName": "EO Mag"
     },
     {
       "title": "The Ground Beneath the Cloud: Dispersion and Dependency in the Digital Age",
