@@ -1,6 +1,27 @@
 {
-  "generated": "2026-12-28T15:54:38.523Z",
+  "generated": "2026-12-29T14:44:40.582Z",
   "newsItems": [
+    {
+      "title": "Satellite Imagery Shows Damage to Havana Naval Facilities After U.S. Airstrikes",
+      "link": "https://spacewatch.global/2026/12/satellite-imagery-shows-damage-to-havana-naval-facilities-after-u-s-airstrikes/",
+      "pubDate": "Tue, 29 Dec 2026 07:00:00 +0000",
+      "description": "Commercial satellite imagery from Planet Labs has revealed damage to naval facilities at the Port of Havana following US airstrikes carried out by F-35A fighter jets on 28 December. The images provide a visual record of the damage caused by the operation, which US President Donald Trump said targete",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "Six Radar Satellites Join Italy’s IRIDE Earth Observation Program",
+      "link": "https://spacewatch.global/2026/12/six-radar-satellites-join-italys-iride-earth-observation-program/",
+      "pubDate": "Tue, 29 Dec 2026 07:00:00 +0000",
+      "description": "Italy has launched six new radar satellites for its IRIDE EO program, expanding the country's radar imaging capabilities. The satellites were launched aboard Vega-C, Europe's light-lift rocket, on December 28, marking the seventh IRIDE launch campaign since the program's first pathfinder satellite e",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "Vega C Deploys Six Nimbus SAR Satellites for Italy’s IRIDE Constellation",
+      "link": "https://satnews.com/2026/12/28/vega-c-deploys-six-nimbus-sar-satellites-for-italys-iride-constellation/",
+      "pubDate": "Mon, 28 Dec 2026 17:44:32 +0000",
+      "description": "An Avio Vega C rocket lifted off from the Guiana Space Centre in Kourou, French Guiana, at 4:44 a.m. EST on Dec. 28, successfully deploying six Nimbus synthetic aperture radar [&#8230;]",
+      "feedName": "Satnews"
+    },
     {
       "title": "Avio Completes Third and Final Vega C Mission of 2026",
       "link": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/",
@@ -21,20 +42,6 @@
       "pubDate": "Sun, 27 Dec 2026 12:13:48 +0000",
       "description": "Iran condemned the killing of Abu Issa as a 'terrorist act'",
       "feedName": "Euractiv"
-    },
-    {
-      "title": "SpaceX Issues First On-Record Explanation for October Ukraine Starlink Speed Limits",
-      "link": "https://satnews.com/2026/12/26/spacex-issues-first-on-record-explanation-for-october-ukraine-starlink-speed-limits/",
-      "pubDate": "Sun, 27 Dec 2026 00:24:53 +0000",
-      "description": "SpaceX issued its first on-record explanation on Wednesday, Dec. 23, 2026, for the October satellite service disruptions in Ukraine, acknowledging that the company imposed velocity restrictions on Starlink terminals operating [&#8230;]",
-      "feedName": "Satnews"
-    },
-    {
-      "title": "Italy’s €1 Billion Iride Constellation Tests Commercial Sustainability of Publicly Funded EO Imagery",
-      "link": "https://satnews.com/2026/12/26/italys-e1-billion-iride-constellation-tests-commercial-sustainability-of-publicly-funded-eo-imagery/",
-      "pubDate": "Sun, 27 Dec 2026 00:19:41 +0000",
-      "description": "Italy&#8217;s €1 billion ($1.07 billion) Iride Earth observation (EO) program is serving as a critical test case for whether government-funded geospatial constellations can generate enough commercial revenue to finance their [&#8230;]",
-      "feedName": "Satnews"
     },
     {
       "title": "All I Want for Christmas Is Fungible Counter Drone Systems",
@@ -63,13 +70,6 @@
       "pubDate": "Wed, 23 Dec 2026 09:00:31 +0000",
       "description": "A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were mostly involuntary transfers from manned aircraft and were suppo",
       "feedName": "War on the Rocks"
-    },
-    {
-      "title": "Telesat GEO Negotiates Strategic Financing Ahead of Jan. 18 Debt Update",
-      "link": "https://satnews.com/2026/12/22/telesat-geo-negotiates-strategic-financing-ahead-of-jan-18-debt-update/",
-      "pubDate": "Tue, 22 Dec 2026 16:50:10 +0000",
-      "description": "Telesat Corporation disclosed on Monday, Dec. 21, 2026, that its legacy geostationary orbit (GEO) subsidiary is engaged in negotiations regarding one or more potential strategic financing transactions, with a formal [&#8230;]",
-      "feedName": "Satnews"
     },
     {
       "title": "Lithuania approves windfall profits tax on oil to fund defence spending",
@@ -156,27 +156,6 @@
       "feedName": "Euractiv"
     },
     {
-      "title": "#SpaceWatchGL GRAY SPACE – 2026 Wrap-Up: Space Weaponisation – Crossing the Doctrinal Rubicon",
-      "link": "https://spacewatch.global/2026/12/spacewatchgl-gray-space-2026-wrap-up-space-weaponisation-crossing-the-doctrinal-rubicon/",
-      "pubDate": "Fri, 18 Dec 2026 10:00:00 +0000",
-      "description": " Written by Christophe Bosquillon.  2026 marked a turning point in space security doctrine. Christophe Bosquillon examines the strategic and industrial consequences of space weaponisation and Europe's challenge of translating growing defence budgets into coherent military capabilities.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "#SpaceWatchGL Analysis: ESA Council Adds €177 Million for Resilience as Warsaw Centre Takes Shape",
-      "link": "https://spacewatch.global/2026/12/spacewatchgl-analysis-esa-council-adds-e177-million-for-resilience-as-warsaw-centre-takes-shape/",
-      "pubDate": "Fri, 18 Dec 2026 09:00:00 +0000",
-      "description": "Two days after the Rome ministerial, ESA's Council approved a €7.9 billion budget for 2027, below this year's level, while Member States added €177 million for resilience. The agency also set an autumn 2027 opening for its new Warsaw centre and a February tender for its crew vehicle.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "US House Backs Moon Base, With Partners Off the Critical Path",
-      "link": "https://spacewatch.global/2026/12/moon-base/",
-      "pubDate": "Fri, 18 Dec 2026 07:00:00 +0000",
-      "description": "The US House has passed the NASA Authorization Act of 2026 by 413 votes to 10. The bill would back a Moon Base and extend ISS operations to 2032, but it looks to international partners only for contributions off the critical path. Days after ESA's ministerial in Rome, that matters for Europe.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "ESA Ends 2026 on a Path to Independence",
       "link": "https://payloadspace.com/esa-ends-2026-on-a-path-to-independence/",
       "pubDate": "Fri, 18 Dec 2026 06:33:00 +0000",
@@ -196,13 +175,6 @@
       "pubDate": "Thu, 17 Dec 2026 09:00:12 +0000",
       "description": "In the span of six days in November, technology failures disrupted systems at Microsoft, JPMorgan Chase, Apple, and even the National Security Agency&#8217;s classified internal communication network. The disruptions raised fears of a coordinated cyberattack, but officials have found no evidence lin",
       "feedName": "War on the Rocks"
-    },
-    {
-      "title": "The estimated cost of the Sentinel ICBM program has doubled",
-      "link": "https://www.defenseone.com/defense-systems/2026/12/sentinel-icbm-cost-doubled/417851/",
-      "pubDate": "Wed, 16 Dec 2026 21:47:23 -0500",
-      "description": "“We made some assumptions,” the program chief said. “Many of those assumptions did not ring true.”",
-      "feedName": "Defense One"
     },
     {
       "title": "Rethinking European Collective Defense, Without Relying as Much on America",
