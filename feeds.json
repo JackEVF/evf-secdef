@@ -1,6 +1,27 @@
 {
-  "generated": "2026-12-29T14:44:40.582Z",
+  "generated": "2026-12-30T13:52:15.481Z",
   "newsItems": [
+    {
+      "title": "Launch and funding uncertainty loom over new White House space security strategy",
+      "link": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
+      "pubDate": "Wed, 30 Dec 2026 04:19:23 -0500",
+      "description": "The strategy lays an aggressive U.S. stake in space.",
+      "feedName": "Defense One"
+    },
+    {
+      "title": "New U.S. Space Security Strategy Signals Readiness to Fight and Win Wars in Space",
+      "link": "https://spacewatch.global/2026/12/new-u-s-space-security-strategy-signals-readiness-to-fight-and-win-wars-in-space/",
+      "pubDate": "Wed, 30 Dec 2026 07:00:00 +0000",
+      "description": "The United States has made military power a central element of its approach to space security, outlining a new space strategy that calls for using space capabilities to support military operations on Earth and defeat aggression in space if deterrence fails.",
+      "feedName": "SpaceWatch Global"
+    },
+    {
+      "title": "ISRO Approves SpaDeX-2 and SpaDeX-3 Docking Test Missions",
+      "link": "https://satnews.com/2026/12/29/isro-approves-spadex-2-and-spadex-3-docking-test-missions/",
+      "pubDate": "Tue, 29 Dec 2026 15:53:33 +0000",
+      "description": "The Indian Space Research Organisation (ISRO) has approved two follow-on orbital docking test missions, SpaDeX-2 and SpaDeX-3, according to the Indian Department of Space’s 2026 achievements report released on Dec. [&#8230;]",
+      "feedName": "Satnews"
+    },
     {
       "title": "Satellite Imagery Shows Damage to Havana Naval Facilities After U.S. Airstrikes",
       "link": "https://spacewatch.global/2026/12/satellite-imagery-shows-damage-to-havana-naval-facilities-after-u-s-airstrikes/",
@@ -28,13 +49,6 @@
       "pubDate": "Mon, 28 Dec 2026 15:02:43 +0000",
       "description": "Italian rocket builder Avio has successfully completed its third and final Vega C mission of 2026, launching six radar-imaging satellites for the Italian government’s €1.07 billion IRIDE Earth observation programme. The launch took place five days later than originally planned following delays to an",
       "feedName": "European Spaceflight"
-    },
-    {
-      "title": "NASA’s James Webb Space Telescope Details Evidence of First-Generation Stars",
-      "link": "https://satnews.com/2026/12/27/nasas-james-webb-space-telescope-details-evidence-of-first-generation-stars/",
-      "pubDate": "Sun, 27 Dec 2026 21:54:43 +0000",
-      "description": "Astronomers using the James Webb Space Telescope (JWST)—a joint flagship mission of NASA, the European Space Agency (ESA), and the Canadian Space Agency (CSA)—have presented detailed evidence of likely first-generation [&#8230;]",
-      "feedName": "Satnews"
     },
     {
       "title": "Lebanon slams ‘dangerous escalation’ after Israeli strike kills Hezbollah commander",
@@ -121,20 +135,6 @@
       "feedName": "War on the Rocks"
     },
     {
-      "title": "EXCLUSIVE: Von der Leyen dispatches closest aide to Israel",
-      "link": "https://www.rapporteur.com/news/exclusive-von-der-leyen-dispatches-closest-aide-to-israel/",
-      "pubDate": "Mon, 21 Dec 2026 08:21:42 +0000",
-      "description": "Björn Seibert will meet the team of Gadi Eisenkot, the new Israeli prime minister ",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "Von der Leyen’s man in Israel",
-      "link": "https://www.rapporteur.com/news/rapporteur-am-von-der-leyens-man-in-israel/",
-      "pubDate": "Mon, 21 Dec 2026 06:21:39 +0000",
-      "description": "Also, in Monday's edition: Canada’s associate ambitions",
-      "feedName": "Euractiv"
-    },
-    {
       "title": "ESA to Launch European Crew Capsule Call as Early as February 2027",
       "link": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/",
       "pubDate": "Mon, 21 Dec 2026 06:00:03 +0000",
@@ -142,32 +142,11 @@
       "feedName": "European Spaceflight"
     },
     {
-      "title": "AI is disrupting entry-level jobs. Can schools keep up?",
-      "link": "https://www.rapporteur.com/opinion/ai-is-killing-entry-level-jobs-schools-need-to-catch-up/",
-      "pubDate": "Mon, 21 Dec 2026 03:00:45 +0000",
-      "description": "If governments don't move faster, employers will be left to close the gap",
-      "feedName": "Euractiv"
-    },
-    {
-      "title": "EU regions seek a greater say in Europe’s defence build-up",
-      "link": "https://www.rapporteur.com/news/eu-regions-seek-a-greater-say-in-europes-defence-build-up/",
-      "pubDate": "Mon, 21 Dec 2026 03:00:29 +0000",
-      "description": "Military mobility, dual-use infrastructure and defence investment have a local impact, the Committee of Region says",
-      "feedName": "Euractiv"
-    },
-    {
       "title": "ESA Ends 2026 on a Path to Independence",
       "link": "https://payloadspace.com/esa-ends-2026-on-a-path-to-independence/",
       "pubDate": "Fri, 18 Dec 2026 06:33:00 +0000",
       "description": "ESA ended 2026 by declaring its pending independence from NASA.\nThe post ESA Ends 2026 on a Path to Independence appeared first on Payload.\n",
       "feedName": "Payload Space"
-    },
-    {
-      "title": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
-      "link": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/",
-      "pubDate": "Fri, 18 Dec 2026 06:00:27 +0000",
-      "description": "The European Space Agency has closed the contract for the development of its refuelling module for the NASA-led Lunar Gateway and is exploring the possibility of repurposing its habitation module for use on the lunar surface. Speaking during a media briefing following a meeting of the ESA Council on",
-      "feedName": "European Spaceflight"
     },
     {
       "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
