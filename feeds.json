@@ -1,6 +1,20 @@
 {
-  "generated": "2026-12-30T13:52:15.481Z",
+  "generated": "2026-12-31T14:04:38.247Z",
   "newsItems": [
+    {
+      "title": "Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond",
+      "link": "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/",
+      "pubDate": "Wed, 30 Dec 2026 20:19:19 +0000",
+      "description": "Some former US government officials and outside experts expressed concerns about the document&#8217;s assertion of US &#8220;manifest destiny&#8221; in space and rhetoric that seems to be extending President Donald Trump&#8217;s &#8220;America First&#8221; mantra to the heavens.\n",
+      "feedName": "Breaking Defense"
+    },
+    {
+      "title": "White House National Space Security Strategy Directs Cislunar Presence and AI-Enabled Targeting Network",
+      "link": "https://satnews.com/2026/12/30/white-house-national-space-security-strategy-directs-cislunar-presence-and-ai-enabled-targeting-network/",
+      "pubDate": "Wed, 30 Dec 2026 15:27:56 +0000",
+      "description": "The White House released its National Space Security Strategy on Tuesday, Dec. 29, 2026, directing federal agencies to establish sustained infrastructure between Earth and the Moon while ordering the Pentagon [&#8230;]",
+      "feedName": "Satnews"
+    },
     {
       "title": "Launch and funding uncertainty loom over new White House space security strategy",
       "link": "https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/",
@@ -35,13 +49,6 @@
       "pubDate": "Tue, 29 Dec 2026 07:00:00 +0000",
       "description": "Italy has launched six new radar satellites for its IRIDE EO program, expanding the country's radar imaging capabilities. The satellites were launched aboard Vega-C, Europe's light-lift rocket, on December 28, marking the seventh IRIDE launch campaign since the program's first pathfinder satellite e",
       "feedName": "SpaceWatch Global"
-    },
-    {
-      "title": "Vega C Deploys Six Nimbus SAR Satellites for Italy’s IRIDE Constellation",
-      "link": "https://satnews.com/2026/12/28/vega-c-deploys-six-nimbus-sar-satellites-for-italys-iride-constellation/",
-      "pubDate": "Mon, 28 Dec 2026 17:44:32 +0000",
-      "description": "An Avio Vega C rocket lifted off from the Guiana Space Centre in Kourou, French Guiana, at 4:44 a.m. EST on Dec. 28, successfully deploying six Nimbus synthetic aperture radar [&#8230;]",
-      "feedName": "Satnews"
     },
     {
       "title": "Avio Completes Third and Final Vega C Mission of 2026",
@@ -107,13 +114,6 @@
       "feedName": "Euractiv"
     },
     {
-      "title": "Gilmour Space Secures Approvals for First Hypersonic Test Flight",
-      "link": "https://spacewatch.global/2026/12/gilmour-space-secures-approvals-for-first-hypersonic-test-flight/",
-      "pubDate": "Tue, 22 Dec 2026 07:00:00 +0000",
-      "description": "Gilmour Space Technologies has secured regulatory approval for its first hypersonic suborbital test flight, clearing the way for the company to attempt its Hyperflight-1 mission from Bowen Orbital Spaceport in North Queensland.",
-      "feedName": "SpaceWatch Global"
-    },
-    {
       "title": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
       "link": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/",
       "pubDate": "Tue, 22 Dec 2026 06:00:50 +0000",
@@ -140,13 +140,6 @@
       "pubDate": "Mon, 21 Dec 2026 06:00:03 +0000",
       "description": "The European Space Agency is preparing to launch a call as early as February 2027 to award three contracts for preliminary design studies for a European crew capsule. During ESA’s Intermediate Ministerial Meeting in Rome on 15 December, member states agreed to reallocate €100 million in previously s",
       "feedName": "European Spaceflight"
-    },
-    {
-      "title": "ESA Ends 2026 on a Path to Independence",
-      "link": "https://payloadspace.com/esa-ends-2026-on-a-path-to-independence/",
-      "pubDate": "Fri, 18 Dec 2026 06:33:00 +0000",
-      "description": "ESA ended 2026 by declaring its pending independence from NASA.\nThe post ESA Ends 2026 on a Path to Independence appeared first on Payload.\n",
-      "feedName": "Payload Space"
     },
     {
       "title": "Military Readiness in an Age of Contractor-Managed Infrastructure",
